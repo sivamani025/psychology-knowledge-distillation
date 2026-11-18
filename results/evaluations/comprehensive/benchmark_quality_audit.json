@@ -1,0 +1,10421 @@
+{
+  "total_records": 700,
+  "dimensions": {
+    "belief_inference": 100,
+    "cross_domain_generalization": 100,
+    "emotion_inference": 100,
+    "intention_inference": 100,
+    "psychology_knowledge": 100,
+    "social_reasoning": 100,
+    "theory_of_mind": 100
+  },
+  "difficulty": {
+    "easy": 210,
+    "medium": 350,
+    "hard": 140
+  },
+  "answer_distribution": {
+    "A": 175,
+    "B": 182,
+    "C": 178,
+    "D": 165
+  },
+  "duplicate_questions": [
+    [
+      "BI_013",
+      "BI_049",
+      "EI_006",
+      "EI_039"
+    ],
+    [
+      "BI_018",
+      "EI_079"
+    ],
+    [
+      "BI_029",
+      "BI_061"
+    ],
+    [
+      "BI_030",
+      "TM_006",
+      "TM_016",
+      "TM_026",
+      "TM_036",
+      "TM_046",
+      "TM_056",
+      "TM_066"
+    ],
+    [
+      "BI_052",
+      "TM_002",
+      "TM_012",
+      "TM_022",
+      "TM_032",
+      "TM_042",
+      "TM_052",
+      "TM_062"
+    ],
+    [
+      "BI_066",
+      "EI_025"
+    ],
+    [
+      "BI_067",
+      "BI_070"
+    ],
+    [
+      "BI_069",
+      "BI_080"
+    ],
+    [
+      "BI_085",
+      "EI_085",
+      "EI_094"
+    ],
+    [
+      "BI_092",
+      "EI_015"
+    ],
+    [
+      "CD_001",
+      "CD_006",
+      "CD_011",
+      "CD_016",
+      "CD_021",
+      "CD_026",
+      "CD_031",
+      "CD_036",
+      "CD_041",
+      "CD_046",
+      "CD_051",
+      "CD_056",
+      "CD_061",
+      "CD_066",
+      "CD_071",
+      "CD_076",
+      "CD_081",
+      "CD_086",
+      "CD_091",
+      "CD_096",
+      "EI_063"
+    ],
+    [
+      "CD_002",
+      "CD_007",
+      "CD_012",
+      "CD_017",
+      "CD_022",
+      "CD_027",
+      "CD_032",
+      "CD_037",
+      "CD_042",
+      "CD_047",
+      "CD_052",
+      "CD_057",
+      "CD_062",
+      "CD_067",
+      "CD_072",
+      "CD_077",
+      "CD_082",
+      "CD_087",
+      "CD_092",
+      "CD_097"
+    ],
+    [
+      "CD_003",
+      "CD_008",
+      "CD_013",
+      "CD_018",
+      "CD_023",
+      "CD_028",
+      "CD_033",
+      "CD_038",
+      "CD_043",
+      "CD_048",
+      "CD_053",
+      "CD_058",
+      "CD_063",
+      "CD_068",
+      "CD_073",
+      "CD_078",
+      "CD_083",
+      "CD_088",
+      "CD_093",
+      "CD_098"
+    ],
+    [
+      "CD_004",
+      "CD_009",
+      "CD_014",
+      "CD_019",
+      "CD_024",
+      "CD_029",
+      "CD_034",
+      "CD_039",
+      "CD_044",
+      "CD_049",
+      "CD_054",
+      "CD_059",
+      "CD_064",
+      "CD_069",
+      "CD_074",
+      "CD_079",
+      "CD_084",
+      "CD_089",
+      "CD_094",
+      "CD_099"
+    ],
+    [
+      "CD_005",
+      "CD_010",
+      "CD_015",
+      "CD_020",
+      "CD_025",
+      "CD_030",
+      "CD_035",
+      "CD_040",
+      "CD_045",
+      "CD_050",
+      "CD_055",
+      "CD_060",
+      "CD_065",
+      "CD_070",
+      "CD_075",
+      "CD_080",
+      "CD_085",
+      "CD_090",
+      "CD_095",
+      "CD_100"
+    ],
+    [
+      "EI_014",
+      "EI_099"
+    ],
+    [
+      "EI_017",
+      "EI_040"
+    ],
+    [
+      "EI_024",
+      "EI_100"
+    ],
+    [
+      "EI_028",
+      "EI_061"
+    ],
+    [
+      "EI_068",
+      "EI_089"
+    ],
+    [
+      "II_001",
+      "II_011",
+      "II_021",
+      "II_031",
+      "II_041",
+      "II_051",
+      "II_061"
+    ],
+    [
+      "II_002",
+      "II_012",
+      "II_022",
+      "II_032",
+      "II_042",
+      "II_052",
+      "II_062"
+    ],
+    [
+      "II_003",
+      "II_013",
+      "II_023",
+      "II_033",
+      "II_043",
+      "II_053",
+      "II_063"
+    ],
+    [
+      "II_004",
+      "II_014",
+      "II_024",
+      "II_034",
+      "II_044",
+      "II_054",
+      "II_064"
+    ],
+    [
+      "II_005",
+      "II_015",
+      "II_025",
+      "II_035",
+      "II_045",
+      "II_055",
+      "II_065"
+    ],
+    [
+      "II_006",
+      "II_016",
+      "II_026",
+      "II_036",
+      "II_046",
+      "II_056",
+      "II_066"
+    ],
+    [
+      "II_007",
+      "II_017",
+      "II_027",
+      "II_037",
+      "II_047",
+      "II_057",
+      "II_067"
+    ],
+    [
+      "II_008",
+      "II_018",
+      "II_028",
+      "II_038",
+      "II_048",
+      "II_058",
+      "II_068"
+    ],
+    [
+      "II_009",
+      "II_019",
+      "II_029",
+      "II_039",
+      "II_049",
+      "II_059",
+      "II_069"
+    ],
+    [
+      "II_010",
+      "II_020",
+      "II_030",
+      "II_040",
+      "II_050",
+      "II_060",
+      "II_070"
+    ],
+    [
+      "II_071",
+      "II_076",
+      "II_081",
+      "II_086",
+      "II_091",
+      "II_096"
+    ],
+    [
+      "II_072",
+      "II_077",
+      "II_082",
+      "II_087",
+      "II_092",
+      "II_097"
+    ],
+    [
+      "II_073",
+      "II_078",
+      "II_083",
+      "II_088",
+      "II_093",
+      "II_098"
+    ],
+    [
+      "II_074",
+      "II_079",
+      "II_084",
+      "II_089",
+      "II_094",
+      "II_099"
+    ],
+    [
+      "II_075",
+      "II_080",
+      "II_085",
+      "II_090",
+      "II_095",
+      "II_100"
+    ],
+    [
+      "SR_001",
+      "SR_011",
+      "SR_021",
+      "SR_031",
+      "SR_041",
+      "SR_051",
+      "SR_061"
+    ],
+    [
+      "SR_002",
+      "SR_012",
+      "SR_022",
+      "SR_032",
+      "SR_042",
+      "SR_052",
+      "SR_062"
+    ],
+    [
+      "SR_003",
+      "SR_013",
+      "SR_023",
+      "SR_033",
+      "SR_043",
+      "SR_053",
+      "SR_063"
+    ],
+    [
+      "SR_004",
+      "SR_014",
+      "SR_024",
+      "SR_034",
+      "SR_044",
+      "SR_054",
+      "SR_064"
+    ],
+    [
+      "SR_005",
+      "SR_015",
+      "SR_025",
+      "SR_035",
+      "SR_045",
+      "SR_055",
+      "SR_065"
+    ],
+    [
+      "SR_006",
+      "SR_016",
+      "SR_026",
+      "SR_036",
+      "SR_046",
+      "SR_056",
+      "SR_066"
+    ],
+    [
+      "SR_007",
+      "SR_017",
+      "SR_027",
+      "SR_037",
+      "SR_047",
+      "SR_057",
+      "SR_067"
+    ],
+    [
+      "SR_008",
+      "SR_018",
+      "SR_028",
+      "SR_038",
+      "SR_048",
+      "SR_058",
+      "SR_068"
+    ],
+    [
+      "SR_009",
+      "SR_019",
+      "SR_029",
+      "SR_039",
+      "SR_049",
+      "SR_059",
+      "SR_069"
+    ],
+    [
+      "SR_010",
+      "SR_020",
+      "SR_030",
+      "SR_040",
+      "SR_050",
+      "SR_060",
+      "SR_070"
+    ],
+    [
+      "SR_071",
+      "SR_076",
+      "SR_081",
+      "SR_086",
+      "SR_091",
+      "SR_096"
+    ],
+    [
+      "SR_072",
+      "SR_077",
+      "SR_082",
+      "SR_087",
+      "SR_092",
+      "SR_097"
+    ],
+    [
+      "SR_073",
+      "SR_078",
+      "SR_083",
+      "SR_088",
+      "SR_093",
+      "SR_098"
+    ],
+    [
+      "SR_074",
+      "SR_079",
+      "SR_084",
+      "SR_089",
+      "SR_094",
+      "SR_099"
+    ],
+    [
+      "SR_075",
+      "SR_080",
+      "SR_085",
+      "SR_090",
+      "SR_095",
+      "SR_100"
+    ],
+    [
+      "TM_001",
+      "TM_011",
+      "TM_021",
+      "TM_031",
+      "TM_041",
+      "TM_051",
+      "TM_061"
+    ],
+    [
+      "TM_003",
+      "TM_013",
+      "TM_023",
+      "TM_033",
+      "TM_043",
+      "TM_053",
+      "TM_063"
+    ],
+    [
+      "TM_004",
+      "TM_014",
+      "TM_024",
+      "TM_034",
+      "TM_044",
+      "TM_054",
+      "TM_064"
+    ],
+    [
+      "TM_005",
+      "TM_015",
+      "TM_025",
+      "TM_035",
+      "TM_045",
+      "TM_055",
+      "TM_065"
+    ],
+    [
+      "TM_007",
+      "TM_017",
+      "TM_027",
+      "TM_037",
+      "TM_047",
+      "TM_057",
+      "TM_067"
+    ],
+    [
+      "TM_008",
+      "TM_018",
+      "TM_028",
+      "TM_038",
+      "TM_048",
+      "TM_058",
+      "TM_068"
+    ],
+    [
+      "TM_009",
+      "TM_019",
+      "TM_029",
+      "TM_039",
+      "TM_049",
+      "TM_059",
+      "TM_069"
+    ],
+    [
+      "TM_010",
+      "TM_020",
+      "TM_030",
+      "TM_040",
+      "TM_050",
+      "TM_060",
+      "TM_070"
+    ],
+    [
+      "TM_071",
+      "TM_076",
+      "TM_081",
+      "TM_086",
+      "TM_091",
+      "TM_096"
+    ],
+    [
+      "TM_072",
+      "TM_077",
+      "TM_082",
+      "TM_087",
+      "TM_092",
+      "TM_097"
+    ],
+    [
+      "TM_073",
+      "TM_078",
+      "TM_083",
+      "TM_088",
+      "TM_093",
+      "TM_098"
+    ],
+    [
+      "TM_074",
+      "TM_079",
+      "TM_084",
+      "TM_089",
+      "TM_094",
+      "TM_099"
+    ],
+    [
+      "TM_075",
+      "TM_080",
+      "TM_085",
+      "TM_090",
+      "TM_095",
+      "TM_100"
+    ]
+  ],
+  "duplicate_scenarios": [
+    [
+      "CD_001",
+      "CD_051"
+    ],
+    [
+      "CD_002",
+      "CD_052"
+    ],
+    [
+      "CD_003",
+      "CD_053"
+    ],
+    [
+      "CD_004",
+      "CD_054"
+    ],
+    [
+      "CD_005",
+      "CD_055"
+    ],
+    [
+      "CD_006",
+      "CD_056"
+    ],
+    [
+      "CD_007",
+      "CD_057"
+    ],
+    [
+      "CD_008",
+      "CD_058"
+    ],
+    [
+      "CD_009",
+      "CD_059"
+    ],
+    [
+      "CD_010",
+      "CD_060"
+    ],
+    [
+      "CD_011",
+      "CD_061"
+    ],
+    [
+      "CD_012",
+      "CD_062"
+    ],
+    [
+      "CD_013",
+      "CD_063"
+    ],
+    [
+      "CD_014",
+      "CD_064"
+    ],
+    [
+      "CD_015",
+      "CD_065"
+    ],
+    [
+      "CD_016",
+      "CD_066"
+    ],
+    [
+      "CD_017",
+      "CD_067"
+    ],
+    [
+      "CD_018",
+      "CD_068"
+    ],
+    [
+      "CD_019",
+      "CD_069"
+    ],
+    [
+      "CD_020",
+      "CD_070"
+    ],
+    [
+      "CD_021",
+      "CD_071"
+    ],
+    [
+      "CD_022",
+      "CD_072"
+    ],
+    [
+      "CD_023",
+      "CD_073"
+    ],
+    [
+      "CD_024",
+      "CD_074"
+    ],
+    [
+      "CD_025",
+      "CD_075"
+    ],
+    [
+      "CD_026",
+      "CD_076"
+    ],
+    [
+      "CD_027",
+      "CD_077"
+    ],
+    [
+      "CD_028",
+      "CD_078"
+    ],
+    [
+      "CD_029",
+      "CD_079"
+    ],
+    [
+      "CD_030",
+      "CD_080"
+    ],
+    [
+      "CD_031",
+      "CD_081"
+    ],
+    [
+      "CD_032",
+      "CD_082"
+    ],
+    [
+      "CD_033",
+      "CD_083"
+    ],
+    [
+      "CD_034",
+      "CD_084"
+    ],
+    [
+      "CD_035",
+      "CD_085"
+    ],
+    [
+      "CD_036",
+      "CD_086"
+    ],
+    [
+      "CD_037",
+      "CD_087"
+    ],
+    [
+      "CD_038",
+      "CD_088"
+    ],
+    [
+      "CD_039",
+      "CD_089"
+    ],
+    [
+      "CD_040",
+      "CD_090"
+    ],
+    [
+      "CD_041",
+      "CD_091"
+    ],
+    [
+      "CD_042",
+      "CD_092"
+    ],
+    [
+      "CD_043",
+      "CD_093"
+    ],
+    [
+      "CD_044",
+      "CD_094"
+    ],
+    [
+      "CD_045",
+      "CD_095"
+    ],
+    [
+      "CD_046",
+      "CD_096"
+    ],
+    [
+      "CD_047",
+      "CD_097"
+    ],
+    [
+      "CD_048",
+      "CD_098"
+    ],
+    [
+      "CD_049",
+      "CD_099"
+    ],
+    [
+      "CD_050",
+      "CD_100"
+    ]
+  ],
+  "similar_questions": [
+    {
+      "item_1": "PK_035",
+      "item_2": "PK_036",
+      "similarity": 0.943
+    },
+    {
+      "item_1": "BI_067",
+      "item_2": "EI_093",
+      "similarity": 0.938
+    },
+    {
+      "item_1": "BI_070",
+      "item_2": "EI_093",
+      "similarity": 0.938
+    },
+    {
+      "item_1": "BI_019",
+      "item_2": "BI_051",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "EI_012",
+      "item_2": "EI_077",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "EI_013",
+      "item_2": "EI_065",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "BI_009",
+      "item_2": "BI_043",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "BI_014",
+      "item_2": "BI_053",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_003",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_013",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_023",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_033",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_043",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_053",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_040",
+      "item_2": "TM_063",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_008",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_018",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_028",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_038",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_048",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_058",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_024",
+      "item_2": "TM_068",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "EI_049",
+      "item_2": "EI_093",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "BI_067",
+      "item_2": "EI_049",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "BI_070",
+      "item_2": "EI_049",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "PK_091",
+      "item_2": "PK_092",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "BI_010",
+      "item_2": "BI_079",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "BI_035",
+      "item_2": "BI_092",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "BI_035",
+      "item_2": "EI_015",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "BI_088",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "EI_024",
+      "item_2": "EI_028",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "EI_024",
+      "item_2": "EI_061",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "EI_028",
+      "item_2": "EI_100",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "EI_061",
+      "item_2": "EI_100",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "BI_060",
+      "item_2": "BI_083",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "EI_005",
+      "item_2": "EI_097",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "EI_037",
+      "item_2": "EI_100",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "BI_017",
+      "item_2": "EI_086",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "BI_016",
+      "item_2": "BI_050",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_005",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_015",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_025",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_035",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_045",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_055",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "BI_037",
+      "item_2": "TM_065",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "EI_036",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "EI_021",
+      "item_2": "EI_072",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "TM_075",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "TM_080",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "TM_085",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "TM_090",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "TM_095",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "BI_065",
+      "item_2": "TM_100",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "BI_097",
+      "item_2": "EI_071",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "EI_003",
+      "item_2": "EI_037",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "EI_028",
+      "item_2": "EI_068",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "EI_028",
+      "item_2": "EI_089",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "EI_061",
+      "item_2": "EI_068",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "EI_061",
+      "item_2": "EI_089",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "EI_024",
+      "item_2": "EI_037",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "BI_088",
+      "item_2": "TM_075",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "BI_088",
+      "item_2": "TM_080",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "BI_088",
+      "item_2": "TM_085",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "BI_088",
+      "item_2": "TM_090",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "BI_088",
+      "item_2": "TM_095",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "BI_088",
+      "item_2": "TM_100",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "EI_016",
+      "item_2": "EI_095",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "EI_028",
+      "item_2": "EI_037",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_037",
+      "item_2": "EI_061",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_005",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_015",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_025",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_035",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_045",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_055",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "EI_055",
+      "item_2": "TM_065",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_065",
+      "item_2": "II_072",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_065",
+      "item_2": "II_077",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_065",
+      "item_2": "II_082",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_065",
+      "item_2": "II_087",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_065",
+      "item_2": "II_092",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_065",
+      "item_2": "II_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "BI_052",
+      "item_2": "EI_080",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_002",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_012",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_022",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_032",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_042",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_052",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "EI_080",
+      "item_2": "TM_062",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "BI_033",
+      "item_2": "EI_087",
+      "similarity": 0.837
+    },
+    {
+      "item_1": "EI_005",
+      "item_2": "EI_049",
+      "similarity": 0.836
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_062",
+      "item_2": "II_071",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_062",
+      "item_2": "II_076",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_062",
+      "item_2": "II_081",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_062",
+      "item_2": "II_086",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_062",
+      "item_2": "II_091",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_062",
+      "item_2": "II_096",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_004",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_014",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_024",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_034",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_044",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_054",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "EI_009",
+      "item_2": "SR_064",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "BI_013",
+      "item_2": "BI_092",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "BI_013",
+      "item_2": "EI_015",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "BI_049",
+      "item_2": "BI_092",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "BI_049",
+      "item_2": "EI_015",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "EI_006",
+      "item_2": "EI_015",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "EI_024",
+      "item_2": "EI_095",
+      "similarity": 0.827
+    },
+    {
+      "item_1": "EI_095",
+      "item_2": "EI_100",
+      "similarity": 0.827
+    },
+    {
+      "item_1": "EI_016",
+      "item_2": "EI_068",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "EI_016",
+      "item_2": "EI_089",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "EI_065",
+      "item_2": "EI_098",
+      "similarity": 0.822
+    },
+    {
+      "item_1": "EI_016",
+      "item_2": "EI_077",
+      "similarity": 0.821
+    },
+    {
+      "item_1": "EI_028",
+      "item_2": "EI_095",
+      "similarity": 0.821
+    },
+    {
+      "item_1": "EI_061",
+      "item_2": "EI_095",
+      "similarity": 0.821
+    }
+  ],
+  "similar_scenarios": [
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_031",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_081",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_046",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_051",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_096",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_081",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_081",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_081",
+      "item_2": "CD_096",
+      "similarity": 0.932
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_071",
+      "similarity": 0.931
+    },
+    {
+      "item_1": "TM_040",
+      "item_2": "TM_050",
+      "similarity": 0.929
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_045",
+      "similarity": 0.928
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_095",
+      "similarity": 0.928
+    },
+    {
+      "item_1": "CD_075",
+      "item_2": "CD_095",
+      "similarity": 0.928
+    },
+    {
+      "item_1": "TM_040",
+      "item_2": "TM_060",
+      "similarity": 0.927
+    },
+    {
+      "item_1": "TM_040",
+      "item_2": "TM_070",
+      "similarity": 0.927
+    },
+    {
+      "item_1": "SR_025",
+      "item_2": "SR_055",
+      "similarity": 0.926
+    },
+    {
+      "item_1": "TM_035",
+      "item_2": "TM_045",
+      "similarity": 0.926
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_034",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_084",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_041",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_091",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_049",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_054",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_099",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_084",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_084",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_071",
+      "item_2": "CD_091",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_084",
+      "item_2": "CD_099",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "TM_033",
+      "item_2": "TM_043",
+      "similarity": 0.925
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_046",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_096",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_074",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_086",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "CD_086",
+      "item_2": "CD_096",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "TM_035",
+      "item_2": "TM_055",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "TM_035",
+      "item_2": "TM_065",
+      "similarity": 0.924
+    },
+    {
+      "item_1": "SR_024",
+      "item_2": "SR_054",
+      "similarity": 0.923
+    },
+    {
+      "item_1": "TM_010",
+      "item_2": "TM_040",
+      "similarity": 0.923
+    },
+    {
+      "item_1": "TM_033",
+      "item_2": "TM_053",
+      "similarity": 0.923
+    },
+    {
+      "item_1": "TM_033",
+      "item_2": "TM_063",
+      "similarity": 0.923
+    },
+    {
+      "item_1": "TM_039",
+      "item_2": "TM_049",
+      "similarity": 0.923
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_046",
+      "similarity": 0.922
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_096",
+      "similarity": 0.922
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_065",
+      "similarity": 0.922
+    },
+    {
+      "item_1": "CD_071",
+      "item_2": "CD_096",
+      "similarity": 0.922
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_036",
+      "similarity": 0.921
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_086",
+      "similarity": 0.921
+    },
+    {
+      "item_1": "CD_081",
+      "item_2": "CD_086",
+      "similarity": 0.921
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_032",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_082",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_047",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_052",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_097",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_082",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_082",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_082",
+      "item_2": "CD_097",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "TM_039",
+      "item_2": "TM_059",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "TM_039",
+      "item_2": "TM_069",
+      "similarity": 0.92
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_045",
+      "similarity": 0.919
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_095",
+      "similarity": 0.919
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_061",
+      "similarity": 0.919
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_095",
+      "similarity": 0.919
+    },
+    {
+      "item_1": "SR_023",
+      "item_2": "SR_053",
+      "similarity": 0.919
+    },
+    {
+      "item_1": "TM_005",
+      "item_2": "TM_035",
+      "similarity": 0.919
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_046",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_096",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_044",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_094",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_065",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_072",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_096",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_074",
+      "item_2": "CD_094",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "TM_003",
+      "item_2": "TM_033",
+      "similarity": 0.918
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_045",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_095",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_095",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "SR_005",
+      "item_2": "SR_025",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "SR_005",
+      "item_2": "SR_055",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "TM_010",
+      "item_2": "TM_020",
+      "similarity": 0.917
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_021",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_071",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_041",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_091",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_051",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_049",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_099",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_089",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_071",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_091",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_089",
+      "item_2": "CD_099",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "TM_050",
+      "item_2": "TM_060",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "TM_075",
+      "item_2": "TM_095",
+      "similarity": 0.916
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_061",
+      "similarity": 0.915
+    },
+    {
+      "item_1": "SR_021",
+      "item_2": "SR_051",
+      "similarity": 0.915
+    },
+    {
+      "item_1": "TM_009",
+      "item_2": "TM_039",
+      "similarity": 0.915
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_036",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_046",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_086",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_096",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_041",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_091",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_049",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_099",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_051",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_086",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_096",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_091",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_074",
+      "item_2": "CD_099",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "II_074",
+      "item_2": "II_084",
+      "similarity": 0.914
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_039",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_089",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "CD_084",
+      "item_2": "CD_089",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "SR_004",
+      "item_2": "SR_024",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "SR_004",
+      "item_2": "SR_054",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "TM_005",
+      "item_2": "TM_015",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "TM_034",
+      "item_2": "TM_044",
+      "similarity": 0.913
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_042",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_092",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "CD_072",
+      "item_2": "CD_092",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "SR_029",
+      "item_2": "SR_059",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "SR_055",
+      "item_2": "SR_065",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "TM_003",
+      "item_2": "TM_013",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "TM_031",
+      "item_2": "TM_041",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "TM_037",
+      "item_2": "TM_047",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "TM_045",
+      "item_2": "TM_055",
+      "similarity": 0.912
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_036",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_086",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_081",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_047",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_097",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_064",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_087",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_071",
+      "item_2": "CD_086",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_087",
+      "item_2": "CD_097",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_012",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "SR_015",
+      "item_2": "SR_045",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "SR_027",
+      "item_2": "SR_057",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "TM_010",
+      "item_2": "TM_050",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "TM_020",
+      "item_2": "TM_040",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "TM_030",
+      "item_2": "TM_050",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "TM_043",
+      "item_2": "TM_053",
+      "similarity": 0.911
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_045",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_095",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_049",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_099",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_036",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_086",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_065",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_045",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_095",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_095",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_095",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_099",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_066",
+      "item_2": "CD_086",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "CD_090",
+      "item_2": "CD_095",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "II_075",
+      "item_2": "II_085",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "TM_030",
+      "item_2": "TM_040",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "TM_034",
+      "item_2": "TM_054",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "TM_034",
+      "item_2": "TM_064",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "TM_036",
+      "item_2": "TM_046",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "TM_075",
+      "item_2": "TM_085",
+      "similarity": 0.91
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_052",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "II_071",
+      "item_2": "II_081",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "SR_054",
+      "item_2": "SR_064",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "SR_080",
+      "item_2": "SR_095",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_009",
+      "item_2": "TM_019",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_010",
+      "item_2": "TM_060",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_010",
+      "item_2": "TM_070",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_031",
+      "item_2": "TM_051",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_031",
+      "item_2": "TM_061",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_049",
+      "item_2": "TM_059",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "TM_085",
+      "item_2": "TM_095",
+      "similarity": 0.909
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_041",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_091",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_024",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_074",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_015",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_065",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_044",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_094",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_031",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_081",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_047",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_097",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_054",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_061",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_045",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_095",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_059",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_091",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_091",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_074",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_065",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_094",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_081",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_072",
+      "item_2": "CD_097",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_085",
+      "item_2": "CD_095",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "II_003",
+      "item_2": "II_013",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "II_009",
+      "item_2": "II_019",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "SR_003",
+      "item_2": "SR_023",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "SR_003",
+      "item_2": "SR_053",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "SR_005",
+      "item_2": "SR_045",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "TM_032",
+      "item_2": "TM_042",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "TM_037",
+      "item_2": "TM_057",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "TM_037",
+      "item_2": "TM_067",
+      "similarity": 0.908
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_015",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_065",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_045",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_095",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_037",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_087",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_041",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_091",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_064",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_065",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_080",
+      "item_2": "CD_095",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_082",
+      "item_2": "CD_087",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_086",
+      "item_2": "CD_091",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "SR_014",
+      "item_2": "SR_044",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "SR_080",
+      "item_2": "SR_100",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "TM_005",
+      "item_2": "TM_045",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "TM_015",
+      "item_2": "TM_035",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "TM_025",
+      "item_2": "TM_045",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "TM_036",
+      "item_2": "TM_056",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "TM_036",
+      "item_2": "TM_066",
+      "similarity": 0.907
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_049",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_099",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_045",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_095",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_099",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "CD_070",
+      "item_2": "CD_095",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "II_007",
+      "item_2": "II_017",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "II_033",
+      "item_2": "II_053",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "II_039",
+      "item_2": "II_059",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "SR_025",
+      "item_2": "SR_045",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "SR_026",
+      "item_2": "SR_056",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "TM_003",
+      "item_2": "TM_043",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "TM_013",
+      "item_2": "TM_033",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "TM_023",
+      "item_2": "TM_043",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "TM_025",
+      "item_2": "TM_035",
+      "similarity": 0.906
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_011",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_061",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_039",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_089",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_021",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_071",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_036",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_086",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_044",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_094",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_046",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_096",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_065",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_041",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_091",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_041",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_091",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_054",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_062",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_061",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_089",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_071",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_086",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_094",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_066",
+      "item_2": "CD_096",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_076",
+      "item_2": "CD_091",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_081",
+      "item_2": "CD_091",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "II_037",
+      "item_2": "II_057",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "TM_023",
+      "item_2": "TM_033",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "TM_032",
+      "item_2": "TM_052",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "TM_032",
+      "item_2": "TM_062",
+      "similarity": 0.905
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_011",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_061",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_047",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_097",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_041",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_091",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_069",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_061",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_097",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_066",
+      "item_2": "CD_091",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "II_010",
+      "item_2": "II_020",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "SR_022",
+      "item_2": "SR_052",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "SR_053",
+      "item_2": "SR_063",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "SR_095",
+      "item_2": "SR_100",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "TM_005",
+      "item_2": "TM_055",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "TM_005",
+      "item_2": "TM_065",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "TM_020",
+      "item_2": "TM_060",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "TM_075",
+      "item_2": "TM_090",
+      "similarity": 0.904
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_051",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_021",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_071",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_061",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_043",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_093",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_046",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_096",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_073",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_065",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_071",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_073",
+      "item_2": "CD_093",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_091",
+      "item_2": "CD_096",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_032",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "II_040",
+      "item_2": "II_060",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "II_072",
+      "item_2": "II_082",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "SR_001",
+      "item_2": "SR_021",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "SR_001",
+      "item_2": "SR_051",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "SR_004",
+      "item_2": "SR_044",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "SR_013",
+      "item_2": "SR_043",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "SR_030",
+      "item_2": "SR_060",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_003",
+      "item_2": "TM_053",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_003",
+      "item_2": "TM_063",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_004",
+      "item_2": "TM_034",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_009",
+      "item_2": "TM_049",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_010",
+      "item_2": "TM_030",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_019",
+      "item_2": "TM_039",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_029",
+      "item_2": "TM_049",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_080",
+      "item_2": "TM_095",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "TM_085",
+      "item_2": "TM_090",
+      "similarity": 0.903
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_022",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_072",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_042",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_092",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_031",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_081",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_052",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_039",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_089",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_084",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_086",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_057",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_072",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_092",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_066",
+      "item_2": "CD_081",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_074",
+      "item_2": "CD_089",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "II_001",
+      "item_2": "II_011",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "SR_005",
+      "item_2": "SR_035",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "SR_005",
+      "item_2": "SR_065",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "SR_024",
+      "item_2": "SR_044",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "SR_028",
+      "item_2": "SR_058",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "SR_077",
+      "item_2": "SR_092",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "TM_001",
+      "item_2": "TM_031",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "TM_007",
+      "item_2": "TM_037",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "TM_029",
+      "item_2": "TM_039",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "TM_030",
+      "item_2": "TM_060",
+      "similarity": 0.902
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_039",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_089",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_059",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_051",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_071",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "CD_069",
+      "item_2": "CD_089",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "II_006",
+      "item_2": "II_016",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "II_031",
+      "item_2": "II_051",
+      "similarity": 0.901
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_046",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_051",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_096",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_051",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_062",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_081",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_061",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_096",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_062",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "II_003",
+      "item_2": "II_033",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "II_009",
+      "item_2": "II_039",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_062",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "II_036",
+      "item_2": "II_056",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "SR_025",
+      "item_2": "SR_065",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "SR_035",
+      "item_2": "SR_055",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "TM_006",
+      "item_2": "TM_036",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "TM_009",
+      "item_2": "TM_059",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "TM_009",
+      "item_2": "TM_069",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "TM_015",
+      "item_2": "TM_055",
+      "similarity": 0.9
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_037",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_047",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_087",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_097",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_042",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_092",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_065",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_052",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_069",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_087",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_097",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_092",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "II_074",
+      "item_2": "II_089",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "SR_003",
+      "item_2": "SR_043",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "SR_009",
+      "item_2": "SR_029",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "SR_009",
+      "item_2": "SR_059",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "SR_051",
+      "item_2": "SR_061",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "SR_077",
+      "item_2": "SR_097",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "TM_020",
+      "item_2": "TM_030",
+      "similarity": 0.899
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_044",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_094",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_034",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_084",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_031",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_081",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_043",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_093",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_064",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_044",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_094",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_083",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_094",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_094",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_084",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_071",
+      "item_2": "CD_081",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_083",
+      "item_2": "CD_093",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_089",
+      "item_2": "CD_094",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "II_007",
+      "item_2": "II_037",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "SR_007",
+      "item_2": "SR_027",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "SR_007",
+      "item_2": "SR_057",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "SR_011",
+      "item_2": "SR_041",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "SR_045",
+      "item_2": "SR_065",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "TM_005",
+      "item_2": "TM_025",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "TM_013",
+      "item_2": "TM_053",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "TM_025",
+      "item_2": "TM_055",
+      "similarity": 0.898
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_036",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_086",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_043",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_093",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_067",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_051",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_063",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_086",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_093",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "II_010",
+      "item_2": "II_040",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "II_013",
+      "item_2": "II_063",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "II_019",
+      "item_2": "II_069",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "SR_004",
+      "item_2": "SR_034",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "SR_004",
+      "item_2": "SR_064",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "SR_023",
+      "item_2": "SR_043",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "SR_092",
+      "item_2": "SR_097",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "TM_002",
+      "item_2": "TM_032",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "TM_003",
+      "item_2": "TM_023",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "TM_023",
+      "item_2": "TM_053",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "TM_044",
+      "item_2": "TM_054",
+      "similarity": 0.897
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_014",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_019",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_064",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_069",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_024",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_074",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_061",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_049",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_099",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_037",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_087",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_082",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_043",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_093",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_048",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_088",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_098",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_071",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_093",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_064",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_069",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_074",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_069",
+      "item_2": "CD_099",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_072",
+      "item_2": "CD_087",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_088",
+      "item_2": "CD_093",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_093",
+      "item_2": "CD_098",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_003",
+      "item_2": "II_063",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_004",
+      "item_2": "II_014",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_008",
+      "item_2": "II_018",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_009",
+      "item_2": "II_069",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_042",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_017",
+      "item_2": "II_067",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_034",
+      "item_2": "II_054",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_038",
+      "item_2": "II_058",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "II_079",
+      "item_2": "II_084",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "SR_024",
+      "item_2": "SR_064",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "SR_034",
+      "item_2": "SR_054",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "TM_004",
+      "item_2": "TM_014",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "TM_041",
+      "item_2": "TM_051",
+      "similarity": 0.896
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_031",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_081",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_039",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_089",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_057",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_044",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_094",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_065",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_044",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_094",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_069",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_081",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_089",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_079",
+      "item_2": "CD_094",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_084",
+      "item_2": "CD_094",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "II_007",
+      "item_2": "II_067",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "SR_057",
+      "item_2": "SR_067",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "SR_059",
+      "item_2": "SR_069",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "TM_001",
+      "item_2": "TM_011",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "TM_019",
+      "item_2": "TM_059",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "TM_020",
+      "item_2": "TM_050",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "TM_047",
+      "item_2": "TM_057",
+      "similarity": 0.895
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_014",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_064",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_037",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_087",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_044",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_094",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_051",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_064",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_067",
+      "item_2": "CD_087",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_069",
+      "item_2": "CD_094",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "II_001",
+      "item_2": "II_031",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_052",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "II_020",
+      "item_2": "II_070",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_062",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "II_075",
+      "item_2": "II_090",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "SR_017",
+      "item_2": "SR_047",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "SR_019",
+      "item_2": "SR_049",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "SR_044",
+      "item_2": "SR_064",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "SR_078",
+      "item_2": "SR_093",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "TM_007",
+      "item_2": "TM_017",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "TM_015",
+      "item_2": "TM_025",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "TM_029",
+      "item_2": "TM_059",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "TM_046",
+      "item_2": "TM_056",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "TM_071",
+      "item_2": "TM_091",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "TM_095",
+      "item_2": "TM_100",
+      "similarity": 0.894
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_038",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_088",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_009",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_059",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_054",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_024",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_074",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_034",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_084",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_033",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_083",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_064",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_071",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_073",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_048",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_053",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_098",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_067",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_049",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_099",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_075",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_088",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_059",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_088",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_059",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_074",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_069",
+      "item_2": "CD_084",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_073",
+      "item_2": "CD_083",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_088",
+      "item_2": "CD_098",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_094",
+      "item_2": "CD_099",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_006",
+      "item_2": "II_036",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_010",
+      "item_2": "II_070",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_013",
+      "item_2": "II_043",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_019",
+      "item_2": "II_049",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_055",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_071",
+      "item_2": "II_086",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "II_073",
+      "item_2": "II_083",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "SR_075",
+      "item_2": "SR_100",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "TM_006",
+      "item_2": "TM_016",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "TM_009",
+      "item_2": "TM_029",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "TM_013",
+      "item_2": "TM_023",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "TM_050",
+      "item_2": "TM_070",
+      "similarity": 0.893
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_042",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_092",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_043",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_093",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_032",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_082",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_061",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_062",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_053",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_089",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_092",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_092",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_093",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_082",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_052",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_015",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "II_011",
+      "item_2": "II_061",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "II_080",
+      "item_2": "II_085",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "SR_001",
+      "item_2": "SR_041",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "SR_003",
+      "item_2": "SR_033",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "SR_003",
+      "item_2": "SR_063",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "SR_006",
+      "item_2": "SR_026",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "SR_006",
+      "item_2": "SR_056",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "SR_078",
+      "item_2": "SR_098",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "TM_020",
+      "item_2": "TM_070",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "TM_074",
+      "item_2": "TM_094",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "TM_090",
+      "item_2": "TM_095",
+      "similarity": 0.892
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_046",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_096",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_054",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_042",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_092",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_074",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_050",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_100",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_076",
+      "item_2": "CD_096",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_087",
+      "item_2": "CD_092",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_095",
+      "item_2": "CD_100",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "II_013",
+      "item_2": "II_053",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "II_016",
+      "item_2": "II_066",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "II_017",
+      "item_2": "II_047",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "II_019",
+      "item_2": "II_059",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "II_033",
+      "item_2": "II_063",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "II_039",
+      "item_2": "II_069",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "SR_021",
+      "item_2": "SR_041",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "SR_023",
+      "item_2": "SR_063",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "SR_033",
+      "item_2": "SR_053",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "SR_075",
+      "item_2": "SR_080",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "TM_014",
+      "item_2": "TM_034",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "TM_030",
+      "item_2": "TM_070",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "TM_042",
+      "item_2": "TM_052",
+      "similarity": 0.891
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_049",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_054",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_099",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_054",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_048",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_098",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_059",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_084",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_090",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_073",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_064",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_069",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_099",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_073",
+      "item_2": "CD_098",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "II_001",
+      "item_2": "II_061",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "II_020",
+      "item_2": "II_050",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "II_076",
+      "item_2": "II_081",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "SR_005",
+      "item_2": "SR_015",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "SR_079",
+      "item_2": "SR_094",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_002",
+      "item_2": "TM_012",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_011",
+      "item_2": "TM_031",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_015",
+      "item_2": "TM_045",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_019",
+      "item_2": "TM_029",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_021",
+      "item_2": "TM_041",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_024",
+      "item_2": "TM_044",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "TM_072",
+      "item_2": "TM_092",
+      "similarity": 0.89
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_012",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_017",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_062",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_067",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_022",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_072",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_038",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_088",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_059",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_047",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_097",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_063",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_062",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_067",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_072",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_088",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_067",
+      "item_2": "CD_097",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "II_003",
+      "item_2": "II_053",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "II_006",
+      "item_2": "II_066",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "II_009",
+      "item_2": "II_059",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "II_017",
+      "item_2": "II_057",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "II_037",
+      "item_2": "II_067",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "SR_002",
+      "item_2": "SR_022",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "SR_002",
+      "item_2": "SR_052",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "SR_043",
+      "item_2": "SR_063",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "SR_056",
+      "item_2": "SR_066",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "SR_076",
+      "item_2": "SR_091",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "SR_093",
+      "item_2": "SR_098",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "TM_004",
+      "item_2": "TM_044",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "TM_013",
+      "item_2": "TM_043",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "TM_017",
+      "item_2": "TM_037",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "TM_024",
+      "item_2": "TM_034",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "TM_027",
+      "item_2": "TM_047",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "TM_075",
+      "item_2": "TM_100",
+      "similarity": 0.889
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_012",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_062",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_037",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_087",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_043",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_093",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_034",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_084",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_031",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_081",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_042",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_092",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_042",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_092",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_067",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_068",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_085",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_062",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_087",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_068",
+      "item_2": "CD_093",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_074",
+      "item_2": "CD_084",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_076",
+      "item_2": "CD_081",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_077",
+      "item_2": "CD_092",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_082",
+      "item_2": "CD_092",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "II_004",
+      "item_2": "II_034",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "II_008",
+      "item_2": "II_038",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "SR_009",
+      "item_2": "SR_049",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "SR_010",
+      "item_2": "SR_030",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "SR_010",
+      "item_2": "SR_060",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "SR_016",
+      "item_2": "SR_046",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "SR_025",
+      "item_2": "SR_035",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "TM_001",
+      "item_2": "TM_041",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "TM_015",
+      "item_2": "TM_065",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "TM_021",
+      "item_2": "TM_031",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "TM_045",
+      "item_2": "TM_065",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "TM_090",
+      "item_2": "TM_100",
+      "similarity": 0.888
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_040",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_090",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_039",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_089",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_023",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_033",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_073",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_083",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_042",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_092",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_063",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_063",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_059",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_050",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_055",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_100",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_054",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_090",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_090",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_089",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_073",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_083",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_067",
+      "item_2": "CD_092",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_090",
+      "item_2": "CD_100",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "II_007",
+      "item_2": "II_057",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "II_011",
+      "item_2": "II_041",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "II_020",
+      "item_2": "II_060",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "II_040",
+      "item_2": "II_070",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "II_084",
+      "item_2": "II_089",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "SR_007",
+      "item_2": "SR_047",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "SR_008",
+      "item_2": "SR_028",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "SR_008",
+      "item_2": "SR_058",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "SR_029",
+      "item_2": "SR_049",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "SR_076",
+      "item_2": "SR_096",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "SR_079",
+      "item_2": "SR_099",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "TM_007",
+      "item_2": "TM_047",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "TM_016",
+      "item_2": "TM_036",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "TM_026",
+      "item_2": "TM_046",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "TM_027",
+      "item_2": "TM_037",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "TM_043",
+      "item_2": "TM_063",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "TM_071",
+      "item_2": "TM_081",
+      "similarity": 0.887
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_007",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_057",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_052",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_043",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_093",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_022",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_072",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_032",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_082",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_064",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_062",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_047",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_097",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_058",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_055",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_057",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_074",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_057",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_093",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_072",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_067",
+      "item_2": "CD_082",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_092",
+      "item_2": "CD_097",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "II_014",
+      "item_2": "II_064",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "II_016",
+      "item_2": "II_046",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "II_018",
+      "item_2": "II_068",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "SR_027",
+      "item_2": "SR_047",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "SR_052",
+      "item_2": "SR_062",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "TM_013",
+      "item_2": "TM_063",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "TM_025",
+      "item_2": "TM_065",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "TM_026",
+      "item_2": "TM_036",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "TM_080",
+      "item_2": "TM_085",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "TM_081",
+      "item_2": "TM_091",
+      "similarity": 0.886
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_013",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_063",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_023",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_073",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_029",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_034",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_079",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_084",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_048",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_053",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_098",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_038",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_058",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_088",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_050",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_100",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_038",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_088",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_059",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_073",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_083",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_087",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_063",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_075",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_063",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_073",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_079",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_084",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_098",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_073",
+      "item_2": "CD_088",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_075",
+      "item_2": "CD_100",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_083",
+      "item_2": "CD_088",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "II_010",
+      "item_2": "II_060",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "II_072",
+      "item_2": "II_087",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_001",
+      "item_2": "SR_031",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_001",
+      "item_2": "SR_061",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_004",
+      "item_2": "SR_014",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_012",
+      "item_2": "SR_042",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_020",
+      "item_2": "SR_050",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_021",
+      "item_2": "SR_061",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_031",
+      "item_2": "SR_051",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "SR_060",
+      "item_2": "SR_070",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_004",
+      "item_2": "TM_054",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_004",
+      "item_2": "TM_064",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_006",
+      "item_2": "TM_046",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_012",
+      "item_2": "TM_032",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_019",
+      "item_2": "TM_049",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_022",
+      "item_2": "TM_042",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_023",
+      "item_2": "TM_063",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "TM_038",
+      "item_2": "TM_048",
+      "similarity": 0.885
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_052",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_043",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_093",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_072",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "CD_043",
+      "item_2": "CD_078",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "CD_078",
+      "item_2": "CD_093",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "II_004",
+      "item_2": "II_064",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "II_008",
+      "item_2": "II_068",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "II_011",
+      "item_2": "II_051",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "II_016",
+      "item_2": "II_056",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "II_031",
+      "item_2": "II_061",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "II_036",
+      "item_2": "II_066",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "SR_015",
+      "item_2": "SR_025",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "SR_018",
+      "item_2": "SR_048",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "SR_058",
+      "item_2": "SR_068",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "SR_072",
+      "item_2": "SR_097",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "SR_094",
+      "item_2": "SR_099",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "TM_001",
+      "item_2": "TM_051",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "TM_001",
+      "item_2": "TM_061",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "TM_007",
+      "item_2": "TM_057",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "TM_007",
+      "item_2": "TM_067",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "TM_060",
+      "item_2": "TM_070",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "TM_074",
+      "item_2": "TM_084",
+      "similarity": 0.884
+    },
+    {
+      "item_1": "BI_022",
+      "item_2": "TM_007",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_047",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_052",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_097",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_040",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_050",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_090",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_100",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_052",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_071",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_057",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_074",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_034",
+      "item_2": "CD_079",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_062",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_067",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_054",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_097",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_090",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_100",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_035",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "II_077",
+      "item_2": "II_082",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "II_085",
+      "item_2": "II_090",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "SR_024",
+      "item_2": "SR_034",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "SR_041",
+      "item_2": "SR_061",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "SR_072",
+      "item_2": "SR_077",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "SR_091",
+      "item_2": "SR_096",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "TM_019",
+      "item_2": "TM_069",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "TM_022",
+      "item_2": "TM_032",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "TM_049",
+      "item_2": "TM_069",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "TM_084",
+      "item_2": "TM_094",
+      "similarity": 0.883
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_038",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_088",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_057",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_021",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_071",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_064",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_058",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_082",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_088",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_066",
+      "item_2": "CD_071",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "II_001",
+      "item_2": "II_051",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "II_014",
+      "item_2": "II_044",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_065",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "II_018",
+      "item_2": "II_048",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "TM_002",
+      "item_2": "TM_042",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "TM_006",
+      "item_2": "TM_056",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "TM_006",
+      "item_2": "TM_066",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "TM_014",
+      "item_2": "TM_054",
+      "similarity": 0.882
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_023",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_033",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_073",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_083",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_025",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_035",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_075",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_085",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_032",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_082",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_053",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_048",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_053",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_098",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_056",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_083",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_073",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_083",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_075",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_085",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_072",
+      "item_2": "CD_082",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_083",
+      "item_2": "CD_098",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "II_006",
+      "item_2": "II_056",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_032",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "II_081",
+      "item_2": "II_086",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "SR_009",
+      "item_2": "SR_039",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "SR_009",
+      "item_2": "SR_069",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "SR_029",
+      "item_2": "SR_069",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "SR_039",
+      "item_2": "SR_059",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "SR_085",
+      "item_2": "SR_100",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "TM_011",
+      "item_2": "TM_051",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "TM_029",
+      "item_2": "TM_069",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "TM_072",
+      "item_2": "TM_082",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "TM_082",
+      "item_2": "TM_092",
+      "similarity": 0.881
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_037",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_087",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_033",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_083",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_019",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_069",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_049",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_099",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_058",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_057",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_052",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_087",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_083",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_069",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_079",
+      "item_2": "CD_099",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_006",
+      "item_2": "SR_046",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_007",
+      "item_2": "SR_037",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_007",
+      "item_2": "SR_067",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_026",
+      "item_2": "SR_046",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_027",
+      "item_2": "SR_067",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_035",
+      "item_2": "SR_045",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "SR_037",
+      "item_2": "SR_057",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "TM_017",
+      "item_2": "TM_057",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "TM_024",
+      "item_2": "TM_054",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "TM_038",
+      "item_2": "TM_058",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "TM_038",
+      "item_2": "TM_068",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "TM_055",
+      "item_2": "TM_065",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "TM_071",
+      "item_2": "TM_086",
+      "similarity": 0.88
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_048",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_098",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_040",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_090",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_040",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_090",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_075",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_085",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_053",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_098",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_075",
+      "item_2": "CD_090",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_085",
+      "item_2": "CD_090",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_065",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "II_014",
+      "item_2": "II_054",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "II_018",
+      "item_2": "II_058",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "II_034",
+      "item_2": "II_064",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "II_038",
+      "item_2": "II_068",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "II_084",
+      "item_2": "II_094",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "SR_003",
+      "item_2": "SR_013",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "SR_014",
+      "item_2": "SR_024",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "SR_049",
+      "item_2": "SR_069",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "TM_002",
+      "item_2": "TM_052",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "TM_002",
+      "item_2": "TM_062",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "TM_021",
+      "item_2": "TM_051",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "TM_027",
+      "item_2": "TM_057",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "TM_076",
+      "item_2": "TM_091",
+      "similarity": 0.879
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_048",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_098",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_019",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_009",
+      "item_2": "CD_069",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_055",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_062",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_023",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_033",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_073",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_083",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_068",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_068",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_066",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_072",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_058",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_098",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_059",
+      "item_2": "CD_069",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_068",
+      "item_2": "CD_073",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_068",
+      "item_2": "CD_083",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "II_013",
+      "item_2": "II_033",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_045",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "II_019",
+      "item_2": "II_039",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_052",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "SR_023",
+      "item_2": "SR_033",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "SR_047",
+      "item_2": "SR_067",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "TM_004",
+      "item_2": "TM_024",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "TM_016",
+      "item_2": "TM_056",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "TM_053",
+      "item_2": "TM_063",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "TM_081",
+      "item_2": "TM_086",
+      "similarity": 0.878
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_027",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_032",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_077",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_082",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_035",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_085",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_034",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_084",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_057",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_075",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_056",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_070",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_077",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_082",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_075",
+      "item_2": "CD_085",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_079",
+      "item_2": "CD_084",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "II_052",
+      "item_2": "II_062",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "SR_002",
+      "item_2": "SR_042",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "SR_022",
+      "item_2": "SR_042",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "SR_085",
+      "item_2": "SR_095",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "TM_001",
+      "item_2": "TM_021",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "TM_026",
+      "item_2": "TM_056",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "TM_074",
+      "item_2": "TM_089",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "TM_079",
+      "item_2": "TM_094",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "TM_085",
+      "item_2": "TM_100",
+      "similarity": 0.877
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_040",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_090",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_018",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_068",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_029",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_014",
+      "item_2": "CD_079",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_048",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_063",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_098",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_029",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_079",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_036",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_086",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_069",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_060",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_052",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_068",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_090",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_068",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_064",
+      "item_2": "CD_079",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_068",
+      "item_2": "CD_098",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_069",
+      "item_2": "CD_079",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_076",
+      "item_2": "CD_086",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "II_004",
+      "item_2": "II_054",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "II_008",
+      "item_2": "II_058",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "II_017",
+      "item_2": "II_037",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "SR_010",
+      "item_2": "SR_050",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "SR_015",
+      "item_2": "SR_035",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "SR_028",
+      "item_2": "SR_048",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "SR_030",
+      "item_2": "SR_050",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "SR_073",
+      "item_2": "SR_098",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "TM_007",
+      "item_2": "TM_027",
+      "similarity": 0.876
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_016",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_066",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_029",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_004",
+      "item_2": "CD_079",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_025",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_035",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_075",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_085",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_038",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_088",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_056",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_055",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_056",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_072",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_032",
+      "item_2": "CD_077",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_050",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_055",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_100",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_068",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_060",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_049",
+      "item_2": "CD_079",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_085",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_066",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_054",
+      "item_2": "CD_079",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_075",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_085",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_068",
+      "item_2": "CD_088",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_085",
+      "item_2": "CD_100",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "II_023",
+      "item_2": "II_053",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "II_029",
+      "item_2": "II_059",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "SR_008",
+      "item_2": "SR_048",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "SR_034",
+      "item_2": "SR_044",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "SR_035",
+      "item_2": "SR_065",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "TM_011",
+      "item_2": "TM_021",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "TM_012",
+      "item_2": "TM_052",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "TM_014",
+      "item_2": "TM_024",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "TM_072",
+      "item_2": "TM_087",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "TM_084",
+      "item_2": "TM_089",
+      "similarity": 0.875
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_013",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_063",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_058",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_062",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "CD_039",
+      "item_2": "CD_079",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_063",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_055",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "II_020",
+      "item_2": "II_040",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_065",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "II_073",
+      "item_2": "II_088",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "II_079",
+      "item_2": "II_094",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "II_085",
+      "item_2": "II_095",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "SR_026",
+      "item_2": "SR_066",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "SR_036",
+      "item_2": "SR_056",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "SR_073",
+      "item_2": "SR_078",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "SR_080",
+      "item_2": "SR_085",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "TM_006",
+      "item_2": "TM_026",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "TM_017",
+      "item_2": "TM_027",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "TM_022",
+      "item_2": "TM_052",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "TM_059",
+      "item_2": "TM_069",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "TM_077",
+      "item_2": "TM_092",
+      "similarity": 0.874
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_050",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_100",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_059",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_047",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_097",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_045",
+      "item_2": "CD_080",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_055",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_100",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_077",
+      "item_2": "CD_097",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "II_027",
+      "item_2": "II_057",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "II_053",
+      "item_2": "II_063",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "II_059",
+      "item_2": "II_069",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "II_082",
+      "item_2": "II_087",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "SR_006",
+      "item_2": "SR_036",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "SR_006",
+      "item_2": "SR_066",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "SR_013",
+      "item_2": "SR_023",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "TM_082",
+      "item_2": "TM_087",
+      "similarity": 0.873
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_050",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_100",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_017",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_067",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_029",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_079",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_074",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_060",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_100",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_067",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_074",
+      "item_2": "CD_079",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_042",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "II_081",
+      "item_2": "II_091",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "SR_001",
+      "item_2": "SR_011",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "SR_085",
+      "item_2": "SR_090",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "TM_016",
+      "item_2": "TM_026",
+      "similarity": 0.872
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_018",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_068",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_053",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_024",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_019",
+      "item_2": "CD_074",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_024",
+      "item_2": "CD_069",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_068",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_069",
+      "item_2": "CD_074",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_055",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "II_011",
+      "item_2": "II_031",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "II_030",
+      "item_2": "II_060",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "II_057",
+      "item_2": "II_067",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "II_078",
+      "item_2": "II_083",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_014",
+      "item_2": "SR_034",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_015",
+      "item_2": "SR_065",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_021",
+      "item_2": "SR_031",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_022",
+      "item_2": "SR_062",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_032",
+      "item_2": "SR_052",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_046",
+      "item_2": "SR_066",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_074",
+      "item_2": "SR_099",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "SR_082",
+      "item_2": "SR_097",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "TM_002",
+      "item_2": "TM_022",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "TM_014",
+      "item_2": "TM_044",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "TM_075",
+      "item_2": "TM_080",
+      "similarity": 0.871
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_017",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_007",
+      "item_2": "CD_067",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_020",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_070",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_032",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_082",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_033",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_083",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_033",
+      "item_2": "CD_078",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_066",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_057",
+      "item_2": "CD_067",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_070",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_077",
+      "item_2": "CD_082",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_078",
+      "item_2": "CD_083",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "II_016",
+      "item_2": "II_036",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_002",
+      "item_2": "SR_032",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_002",
+      "item_2": "SR_062",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_030",
+      "item_2": "SR_070",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_034",
+      "item_2": "SR_064",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_040",
+      "item_2": "SR_060",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_071",
+      "item_2": "SR_096",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "SR_090",
+      "item_2": "SR_100",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "TM_011",
+      "item_2": "TM_041",
+      "similarity": 0.87
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_008",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_058",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_053",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_027",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_077",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_050",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_100",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_067",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_066",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_041",
+      "item_2": "CD_076",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_070",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_058",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_067",
+      "item_2": "CD_077",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_070",
+      "item_2": "CD_100",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "II_060",
+      "item_2": "II_070",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "II_080",
+      "item_2": "II_095",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "SR_028",
+      "item_2": "SR_068",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "SR_033",
+      "item_2": "SR_043",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "SR_038",
+      "item_2": "SR_058",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "SR_045",
+      "item_2": "SR_055",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "SR_074",
+      "item_2": "SR_079",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "TM_012",
+      "item_2": "TM_022",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "TM_017",
+      "item_2": "TM_047",
+      "similarity": 0.869
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_006",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_056",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_027",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_012",
+      "item_2": "CD_077",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_028",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_013",
+      "item_2": "CD_078",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_060",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_040",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_090",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_063",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_070",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_056",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_056",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_062",
+      "item_2": "CD_077",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_063",
+      "item_2": "CD_078",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_070",
+      "item_2": "CD_090",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "II_021",
+      "item_2": "II_051",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "II_074",
+      "item_2": "II_079",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "SR_010",
+      "item_2": "SR_040",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "SR_010",
+      "item_2": "SR_070",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "SR_042",
+      "item_2": "SR_062",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "SR_071",
+      "item_2": "SR_076",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "TM_044",
+      "item_2": "TM_064",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "TM_091",
+      "item_2": "TM_096",
+      "similarity": 0.868
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_027",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_002",
+      "item_2": "CD_077",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_066",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_038",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_088",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_066",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_038",
+      "item_2": "CD_078",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_044",
+      "item_2": "CD_079",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_047",
+      "item_2": "CD_077",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_052",
+      "item_2": "CD_077",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_078",
+      "item_2": "CD_088",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "II_003",
+      "item_2": "II_043",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "II_009",
+      "item_2": "II_049",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "II_026",
+      "item_2": "II_056",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "II_076",
+      "item_2": "II_091",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "SR_008",
+      "item_2": "SR_038",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "SR_008",
+      "item_2": "SR_068",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "SR_009",
+      "item_2": "SR_019",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "SR_050",
+      "item_2": "SR_070",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "SR_075",
+      "item_2": "SR_090",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "SR_082",
+      "item_2": "SR_092",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "TM_008",
+      "item_2": "TM_038",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "TM_014",
+      "item_2": "TM_064",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "TM_016",
+      "item_2": "TM_046",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "TM_041",
+      "item_2": "TM_061",
+      "similarity": 0.867
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_018",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_068",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_016",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_066",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_058",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_025",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_035",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_075",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_085",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_070",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_070",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_037",
+      "item_2": "CD_077",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_068",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_066",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_070",
+      "item_2": "CD_075",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_070",
+      "item_2": "CD_085",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "II_051",
+      "item_2": "II_061",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "SR_007",
+      "item_2": "SR_017",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "SR_011",
+      "item_2": "SR_021",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "SR_029",
+      "item_2": "SR_039",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "SR_048",
+      "item_2": "SR_068",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "SR_090",
+      "item_2": "SR_095",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "TM_011",
+      "item_2": "TM_061",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "TM_024",
+      "item_2": "TM_064",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "TM_047",
+      "item_2": "TM_067",
+      "similarity": 0.866
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_057",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_028",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "CD_023",
+      "item_2": "CD_078",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_073",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "CD_073",
+      "item_2": "CD_078",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "II_007",
+      "item_2": "II_047",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_062",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "II_056",
+      "item_2": "II_066",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "SR_013",
+      "item_2": "SR_033",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "SR_014",
+      "item_2": "SR_064",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "SR_027",
+      "item_2": "SR_037",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "TM_017",
+      "item_2": "TM_067",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "TM_021",
+      "item_2": "TM_061",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "TM_086",
+      "item_2": "TM_091",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "TM_094",
+      "item_2": "TM_099",
+      "similarity": 0.865
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_020",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_070",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_025",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_035",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_075",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_085",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_056",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_055",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_027",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_077",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_060",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_072",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_060",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_070",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_075",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_085",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_072",
+      "item_2": "CD_077",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "II_014",
+      "item_2": "II_034",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "II_018",
+      "item_2": "II_038",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "II_082",
+      "item_2": "II_092",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "SR_033",
+      "item_2": "SR_063",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "TM_012",
+      "item_2": "TM_042",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "TM_027",
+      "item_2": "TM_067",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "TM_046",
+      "item_2": "TM_066",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "TM_048",
+      "item_2": "TM_058",
+      "similarity": 0.864
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_028",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_003",
+      "item_2": "CD_078",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_048",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_053",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_098",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_039",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_029",
+      "item_2": "CD_089",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_048",
+      "item_2": "CD_078",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_053",
+      "item_2": "CD_078",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_078",
+      "item_2": "CD_098",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_079",
+      "item_2": "CD_089",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "II_010",
+      "item_2": "II_050",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "SR_044",
+      "item_2": "SR_054",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "SR_077",
+      "item_2": "SR_082",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "TM_016",
+      "item_2": "TM_066",
+      "similarity": 0.863
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_010",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_060",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_055",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_022",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_017",
+      "item_2": "CD_072",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_022",
+      "item_2": "CD_067",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_060",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_067",
+      "item_2": "CD_072",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "II_002",
+      "item_2": "II_022",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "II_024",
+      "item_2": "II_054",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "II_028",
+      "item_2": "II_058",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "II_075",
+      "item_2": "II_080",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "SR_031",
+      "item_2": "SR_041",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "SR_083",
+      "item_2": "SR_098",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "TM_026",
+      "item_2": "TM_066",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "TM_071",
+      "item_2": "TM_096",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "TM_073",
+      "item_2": "TM_093",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "TM_080",
+      "item_2": "TM_100",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "TM_089",
+      "item_2": "TM_094",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "TM_092",
+      "item_2": "TM_097",
+      "similarity": 0.862
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_030",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "CD_015",
+      "item_2": "CD_080",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "CD_065",
+      "item_2": "CD_080",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "II_043",
+      "item_2": "II_063",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "II_049",
+      "item_2": "II_069",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "SR_019",
+      "item_2": "SR_029",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "SR_082",
+      "item_2": "SR_087",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "TM_042",
+      "item_2": "TM_062",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "TM_086",
+      "item_2": "TM_096",
+      "similarity": 0.861
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_040",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_090",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "CD_040",
+      "item_2": "CD_080",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "CD_080",
+      "item_2": "CD_090",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "II_001",
+      "item_2": "II_041",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_035",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "II_054",
+      "item_2": "II_064",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "II_058",
+      "item_2": "II_068",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "II_071",
+      "item_2": "II_076",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "II_083",
+      "item_2": "II_088",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "SR_017",
+      "item_2": "SR_027",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "SR_075",
+      "item_2": "SR_095",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "SR_087",
+      "item_2": "SR_097",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "TM_012",
+      "item_2": "TM_062",
+      "similarity": 0.86
+    },
+    {
+      "item_1": "CD_031",
+      "item_2": "CD_076",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "CD_042",
+      "item_2": "CD_077",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "II_042",
+      "item_2": "II_052",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "II_047",
+      "item_2": "II_067",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "SR_013",
+      "item_2": "SR_063",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "TM_022",
+      "item_2": "TM_062",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "TM_074",
+      "item_2": "TM_099",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "TM_080",
+      "item_2": "TM_090",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "TM_087",
+      "item_2": "TM_092",
+      "similarity": 0.859
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_030",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_025",
+      "item_2": "CD_080",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_035",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_075",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_085",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_035",
+      "item_2": "CD_080",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_075",
+      "item_2": "CD_080",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_080",
+      "item_2": "CD_085",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "II_006",
+      "item_2": "II_046",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "II_012",
+      "item_2": "II_022",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "II_077",
+      "item_2": "II_092",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "SR_006",
+      "item_2": "SR_016",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "SR_011",
+      "item_2": "SR_031",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "SR_026",
+      "item_2": "SR_036",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "TM_054",
+      "item_2": "TM_064",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "TM_076",
+      "item_2": "TM_081",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "TM_089",
+      "item_2": "TM_099",
+      "similarity": 0.858
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_026",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "CD_011",
+      "item_2": "CD_076",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "CD_061",
+      "item_2": "CD_076",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "II_003",
+      "item_2": "II_023",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "II_009",
+      "item_2": "II_029",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_055",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "II_050",
+      "item_2": "II_070",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "II_074",
+      "item_2": "II_094",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "SR_039",
+      "item_2": "SR_049",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "SR_043",
+      "item_2": "SR_053",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "SR_080",
+      "item_2": "SR_090",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "SR_083",
+      "item_2": "SR_093",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "TM_008",
+      "item_2": "TM_018",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "TM_051",
+      "item_2": "TM_061",
+      "similarity": 0.857
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_030",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_005",
+      "item_2": "CD_080",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_056",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_050",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_055",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_100",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_036",
+      "item_2": "CD_076",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_050",
+      "item_2": "CD_080",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_055",
+      "item_2": "CD_080",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_080",
+      "item_2": "CD_100",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "SR_031",
+      "item_2": "SR_061",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "SR_037",
+      "item_2": "SR_047",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "SR_072",
+      "item_2": "SR_087",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "SR_084",
+      "item_2": "SR_099",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "TM_028",
+      "item_2": "TM_048",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "TM_057",
+      "item_2": "TM_067",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "TM_072",
+      "item_2": "TM_097",
+      "similarity": 0.856
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_028",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_018",
+      "item_2": "CD_078",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_037",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_027",
+      "item_2": "CD_087",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_068",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_068",
+      "item_2": "CD_078",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_077",
+      "item_2": "CD_087",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "II_007",
+      "item_2": "II_027",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "II_043",
+      "item_2": "II_053",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "II_049",
+      "item_2": "II_059",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "II_055",
+      "item_2": "II_065",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "SR_002",
+      "item_2": "SR_012",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "SR_022",
+      "item_2": "SR_032",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "SR_075",
+      "item_2": "SR_085",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "SR_081",
+      "item_2": "SR_096",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "SR_087",
+      "item_2": "SR_092",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "TM_079",
+      "item_2": "TM_084",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "TM_087",
+      "item_2": "TM_097",
+      "similarity": 0.855
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_016",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_066",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_020",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_070",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_056",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_060",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_026",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_021",
+      "item_2": "CD_076",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_066",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_070",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_071",
+      "item_2": "CD_076",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "II_013",
+      "item_2": "II_023",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "II_019",
+      "item_2": "II_029",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "II_041",
+      "item_2": "II_061",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "II_084",
+      "item_2": "II_099",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "SR_015",
+      "item_2": "SR_055",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "SR_030",
+      "item_2": "SR_040",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "TM_018",
+      "item_2": "TM_038",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "TM_056",
+      "item_2": "TM_066",
+      "similarity": 0.854
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_028",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "CD_008",
+      "item_2": "CD_078",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "CD_028",
+      "item_2": "CD_058",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "CD_058",
+      "item_2": "CD_078",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "II_046",
+      "item_2": "II_066",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "II_047",
+      "item_2": "II_057",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "SR_010",
+      "item_2": "SR_020",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "SR_016",
+      "item_2": "SR_026",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "SR_019",
+      "item_2": "SR_039",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "SR_028",
+      "item_2": "SR_038",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "SR_078",
+      "item_2": "SR_083",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "TM_028",
+      "item_2": "TM_038",
+      "similarity": 0.853
+    },
+    {
+      "item_1": "II_004",
+      "item_2": "II_044",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "II_008",
+      "item_2": "II_048",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "II_010",
+      "item_2": "II_030",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "II_017",
+      "item_2": "II_027",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "SR_008",
+      "item_2": "SR_018",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "SR_017",
+      "item_2": "SR_037",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "SR_083",
+      "item_2": "SR_088",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "TM_073",
+      "item_2": "TM_083",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "TM_077",
+      "item_2": "TM_082",
+      "similarity": 0.852
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_026",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "CD_001",
+      "item_2": "CD_076",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "CD_046",
+      "item_2": "CD_076",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "CD_051",
+      "item_2": "CD_076",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "II_050",
+      "item_2": "II_060",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "II_072",
+      "item_2": "II_077",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "II_075",
+      "item_2": "II_095",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "II_089",
+      "item_2": "II_094",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "SR_011",
+      "item_2": "SR_061",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "SR_039",
+      "item_2": "SR_069",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "SR_084",
+      "item_2": "SR_094",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "TM_052",
+      "item_2": "TM_062",
+      "similarity": 0.851
+    },
+    {
+      "item_1": "II_020",
+      "item_2": "II_030",
+      "similarity": 0.85
+    },
+    {
+      "item_1": "II_083",
+      "item_2": "II_093",
+      "similarity": 0.85
+    },
+    {
+      "item_1": "SR_037",
+      "item_2": "SR_067",
+      "similarity": 0.85
+    },
+    {
+      "item_1": "SR_081",
+      "item_2": "SR_091",
+      "similarity": 0.85
+    },
+    {
+      "item_1": "SR_088",
+      "item_2": "SR_098",
+      "similarity": 0.85
+    },
+    {
+      "item_1": "TM_083",
+      "item_2": "TM_093",
+      "similarity": 0.85
+    },
+    {
+      "item_1": "II_001",
+      "item_2": "II_021",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_062",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "II_071",
+      "item_2": "II_091",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "II_079",
+      "item_2": "II_089",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "SR_012",
+      "item_2": "SR_022",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "SR_041",
+      "item_2": "SR_051",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "SR_072",
+      "item_2": "SR_092",
+      "similarity": 0.849
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_030",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "CD_020",
+      "item_2": "CD_080",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_070",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "CD_070",
+      "item_2": "CD_080",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "II_085",
+      "item_2": "II_100",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "SR_020",
+      "item_2": "SR_030",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "SR_036",
+      "item_2": "SR_046",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "TM_008",
+      "item_2": "TM_048",
+      "similarity": 0.848
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_045",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "II_006",
+      "item_2": "II_026",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "II_032",
+      "item_2": "II_042",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "II_041",
+      "item_2": "II_051",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "II_044",
+      "item_2": "II_064",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "II_048",
+      "item_2": "II_068",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "SR_014",
+      "item_2": "SR_054",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "SR_018",
+      "item_2": "SR_028",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "SR_079",
+      "item_2": "SR_084",
+      "similarity": 0.847
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_030",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "CD_010",
+      "item_2": "CD_080",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "CD_030",
+      "item_2": "CD_060",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "CD_060",
+      "item_2": "CD_080",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "II_011",
+      "item_2": "II_021",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "II_046",
+      "item_2": "II_056",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "II_081",
+      "item_2": "II_096",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "SR_019",
+      "item_2": "SR_069",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "SR_073",
+      "item_2": "SR_088",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "SR_076",
+      "item_2": "SR_081",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "SR_077",
+      "item_2": "SR_087",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "SR_084",
+      "item_2": "SR_089",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "TM_081",
+      "item_2": "TM_096",
+      "similarity": 0.846
+    },
+    {
+      "item_1": "II_016",
+      "item_2": "II_026",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "II_023",
+      "item_2": "II_063",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "II_029",
+      "item_2": "II_069",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "II_078",
+      "item_2": "II_093",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "II_090",
+      "item_2": "II_095",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "SR_017",
+      "item_2": "SR_067",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "SR_032",
+      "item_2": "SR_042",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "SR_081",
+      "item_2": "SR_086",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "SR_088",
+      "item_2": "SR_093",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "TM_078",
+      "item_2": "TM_093",
+      "similarity": 0.845
+    },
+    {
+      "item_1": "SR_016",
+      "item_2": "SR_036",
+      "similarity": 0.844
+    },
+    {
+      "item_1": "SR_040",
+      "item_2": "SR_050",
+      "similarity": 0.844
+    },
+    {
+      "item_1": "SR_049",
+      "item_2": "SR_059",
+      "similarity": 0.844
+    },
+    {
+      "item_1": "SR_089",
+      "item_2": "SR_099",
+      "similarity": 0.844
+    },
+    {
+      "item_1": "TM_018",
+      "item_2": "TM_058",
+      "similarity": 0.844
+    },
+    {
+      "item_1": "TM_073",
+      "item_2": "TM_088",
+      "similarity": 0.844
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_026",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "CD_016",
+      "item_2": "CD_076",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "CD_026",
+      "item_2": "CD_066",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "CD_066",
+      "item_2": "CD_076",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "II_086",
+      "item_2": "II_091",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "SR_038",
+      "item_2": "SR_048",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "SR_072",
+      "item_2": "SR_082",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "TM_008",
+      "item_2": "TM_058",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "TM_008",
+      "item_2": "TM_068",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "TM_028",
+      "item_2": "TM_058",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "TM_084",
+      "item_2": "TM_099",
+      "similarity": 0.843
+    },
+    {
+      "item_1": "II_027",
+      "item_2": "II_067",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "II_033",
+      "item_2": "II_043",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "II_039",
+      "item_2": "II_049",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_065",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "II_080",
+      "item_2": "II_090",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "SR_036",
+      "item_2": "SR_066",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "SR_047",
+      "item_2": "SR_057",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "SR_086",
+      "item_2": "SR_096",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "TM_083",
+      "item_2": "TM_088",
+      "similarity": 0.842
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_026",
+      "similarity": 0.841
+    },
+    {
+      "item_1": "CD_006",
+      "item_2": "CD_076",
+      "similarity": 0.841
+    },
+    {
+      "item_1": "CD_056",
+      "item_2": "CD_076",
+      "similarity": 0.841
+    },
+    {
+      "item_1": "II_004",
+      "item_2": "II_024",
+      "similarity": 0.841
+    },
+    {
+      "item_1": "II_008",
+      "item_2": "II_028",
+      "similarity": 0.841
+    },
+    {
+      "item_1": "SR_012",
+      "item_2": "SR_032",
+      "similarity": 0.841
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_042",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_030",
+      "item_2": "II_070",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_037",
+      "item_2": "II_047",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_044",
+      "item_2": "II_054",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_048",
+      "item_2": "II_058",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_076",
+      "item_2": "II_086",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_089",
+      "item_2": "II_099",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "SR_013",
+      "item_2": "SR_053",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "SR_020",
+      "item_2": "SR_040",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "SR_074",
+      "item_2": "SR_089",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "TM_071",
+      "item_2": "TM_076",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "TM_082",
+      "item_2": "TM_097",
+      "similarity": 0.84
+    },
+    {
+      "item_1": "II_014",
+      "item_2": "II_024",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "II_018",
+      "item_2": "II_028",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "II_072",
+      "item_2": "II_092",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "II_074",
+      "item_2": "II_099",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "SR_071",
+      "item_2": "SR_086",
+      "similarity": 0.839
+    },
+    {
+      "item_1": "II_022",
+      "item_2": "II_032",
+      "similarity": 0.838
+    },
+    {
+      "item_1": "II_040",
+      "item_2": "II_050",
+      "similarity": 0.838
+    },
+    {
+      "item_1": "SR_018",
+      "item_2": "SR_038",
+      "similarity": 0.838
+    },
+    {
+      "item_1": "SR_032",
+      "item_2": "SR_062",
+      "similarity": 0.838
+    },
+    {
+      "item_1": "SR_073",
+      "item_2": "SR_093",
+      "similarity": 0.838
+    },
+    {
+      "item_1": "SR_089",
+      "item_2": "SR_094",
+      "similarity": 0.838
+    },
+    {
+      "item_1": "II_021",
+      "item_2": "II_061",
+      "similarity": 0.837
+    },
+    {
+      "item_1": "SR_016",
+      "item_2": "SR_066",
+      "similarity": 0.837
+    },
+    {
+      "item_1": "SR_040",
+      "item_2": "SR_070",
+      "similarity": 0.837
+    },
+    {
+      "item_1": "SR_086",
+      "item_2": "SR_091",
+      "similarity": 0.837
+    },
+    {
+      "item_1": "TM_074",
+      "item_2": "TM_079",
+      "similarity": 0.837
+    },
+    {
+      "item_1": "II_073",
+      "item_2": "II_078",
+      "similarity": 0.836
+    },
+    {
+      "item_1": "SR_038",
+      "item_2": "SR_068",
+      "similarity": 0.836
+    },
+    {
+      "item_1": "TM_018",
+      "item_2": "TM_028",
+      "similarity": 0.836
+    },
+    {
+      "item_1": "II_005",
+      "item_2": "II_025",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_023",
+      "item_2": "II_043",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_026",
+      "item_2": "II_066",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_029",
+      "item_2": "II_049",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_045",
+      "item_2": "II_055",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_082",
+      "item_2": "II_097",
+      "similarity": 0.835
+    },
+    {
+      "item_1": "II_031",
+      "item_2": "II_041",
+      "similarity": 0.834
+    },
+    {
+      "item_1": "SR_046",
+      "item_2": "SR_056",
+      "similarity": 0.834
+    },
+    {
+      "item_1": "SR_078",
+      "item_2": "SR_088",
+      "similarity": 0.834
+    },
+    {
+      "item_1": "TM_008",
+      "item_2": "TM_028",
+      "similarity": 0.834
+    },
+    {
+      "item_1": "II_015",
+      "item_2": "II_025",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_023",
+      "item_2": "II_033",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_027",
+      "item_2": "II_047",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_029",
+      "item_2": "II_039",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_036",
+      "item_2": "II_046",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_087",
+      "item_2": "II_092",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_090",
+      "item_2": "II_100",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_094",
+      "item_2": "II_099",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "SR_012",
+      "item_2": "SR_062",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "TM_072",
+      "item_2": "TM_077",
+      "similarity": 0.833
+    },
+    {
+      "item_1": "II_075",
+      "item_2": "II_100",
+      "similarity": 0.832
+    },
+    {
+      "item_1": "SR_011",
+      "item_2": "SR_051",
+      "similarity": 0.832
+    },
+    {
+      "item_1": "SR_020",
+      "item_2": "SR_070",
+      "similarity": 0.832
+    },
+    {
+      "item_1": "SR_073",
+      "item_2": "SR_083",
+      "similarity": 0.832
+    },
+    {
+      "item_1": "SR_074",
+      "item_2": "SR_094",
+      "similarity": 0.832
+    },
+    {
+      "item_1": "II_027",
+      "item_2": "II_037",
+      "similarity": 0.831
+    },
+    {
+      "item_1": "II_086",
+      "item_2": "II_096",
+      "similarity": 0.831
+    },
+    {
+      "item_1": "SR_018",
+      "item_2": "SR_068",
+      "similarity": 0.831
+    },
+    {
+      "item_1": "II_030",
+      "item_2": "II_050",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "II_071",
+      "item_2": "II_096",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "II_077",
+      "item_2": "II_087",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "SR_042",
+      "item_2": "SR_052",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "SR_071",
+      "item_2": "SR_091",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "TM_076",
+      "item_2": "TM_096",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "TM_093",
+      "item_2": "TM_098",
+      "similarity": 0.83
+    },
+    {
+      "item_1": "II_024",
+      "item_2": "II_064",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "II_028",
+      "item_2": "II_068",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "SR_050",
+      "item_2": "SR_060",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "TM_018",
+      "item_2": "TM_048",
+      "similarity": 0.829
+    },
+    {
+      "item_1": "II_030",
+      "item_2": "II_040",
+      "similarity": 0.828
+    },
+    {
+      "item_1": "SR_079",
+      "item_2": "SR_089",
+      "similarity": 0.828
+    },
+    {
+      "item_1": "II_021",
+      "item_2": "II_041",
+      "similarity": 0.827
+    },
+    {
+      "item_1": "SR_048",
+      "item_2": "SR_058",
+      "similarity": 0.827
+    },
+    {
+      "item_1": "II_034",
+      "item_2": "II_044",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "II_038",
+      "item_2": "II_048",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "II_095",
+      "item_2": "II_100",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "SR_019",
+      "item_2": "SR_059",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "SR_074",
+      "item_2": "SR_084",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "SR_076",
+      "item_2": "SR_086",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "TM_048",
+      "item_2": "TM_068",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "TM_076",
+      "item_2": "TM_086",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "TM_079",
+      "item_2": "TM_099",
+      "similarity": 0.826
+    },
+    {
+      "item_1": "II_026",
+      "item_2": "II_046",
+      "similarity": 0.825
+    },
+    {
+      "item_1": "TM_018",
+      "item_2": "TM_068",
+      "similarity": 0.825
+    },
+    {
+      "item_1": "TM_088",
+      "item_2": "TM_093",
+      "similarity": 0.825
+    },
+    {
+      "item_1": "II_021",
+      "item_2": "II_031",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "II_079",
+      "item_2": "II_099",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "II_091",
+      "item_2": "II_096",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "SR_017",
+      "item_2": "SR_057",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "SR_071",
+      "item_2": "SR_081",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "TM_028",
+      "item_2": "TM_068",
+      "similarity": 0.824
+    },
+    {
+      "item_1": "II_025",
+      "item_2": "II_065",
+      "similarity": 0.823
+    },
+    {
+      "item_1": "II_026",
+      "item_2": "II_036",
+      "similarity": 0.823
+    },
+    {
+      "item_1": "II_073",
+      "item_2": "II_093",
+      "similarity": 0.823
+    },
+    {
+      "item_1": "TM_073",
+      "item_2": "TM_098",
+      "similarity": 0.823
+    },
+    {
+      "item_1": "TM_077",
+      "item_2": "TM_097",
+      "similarity": 0.823
+    },
+    {
+      "item_1": "TM_079",
+      "item_2": "TM_089",
+      "similarity": 0.823
+    },
+    {
+      "item_1": "TM_088",
+      "item_2": "TM_098",
+      "similarity": 0.822
+    },
+    {
+      "item_1": "II_035",
+      "item_2": "II_045",
+      "similarity": 0.82
+    }
+  ],
+  "duplicate_options": [],
+  "subcategory_counts": {
+    "belief_inference/false_belief": 6,
+    "belief_inference/belief_representation": 6,
+    "belief_inference/belief_update": 19,
+    "belief_inference/belief_evidence": 47,
+    "belief_inference/belief_conflict": 4,
+    "belief_inference/perspective_taking": 15,
+    "belief_inference/second_order_belief": 3,
+    "cross_domain_generalization/integrated_mental_state": 20,
+    "cross_domain_generalization/belief_revision": 20,
+    "cross_domain_generalization/intention_and_emotion": 20,
+    "cross_domain_generalization/social_cognition": 20,
+    "cross_domain_generalization/belief_and_attribution": 20,
+    "emotion_inference/appraisal_and_context": 16,
+    "emotion_inference/expression_and_internal_state": 15,
+    "emotion_inference/mixed_emotions_and_mood": 15,
+    "emotion_inference/physiological_arousal": 14,
+    "emotion_inference/emotion_regulation_and_coping": 14,
+    "emotion_inference/interpersonal_emotion_inference": 13,
+    "emotion_inference/social_and_cultural_context": 13,
+    "intention_inference/goal_inference": 54,
+    "intention_inference/planning": 33,
+    "intention_inference/social_intention": 13,
+    "psychology_knowledge/cognitive_psychology": 20,
+    "psychology_knowledge/learning_memory": 20,
+    "psychology_knowledge/emotion_motivation": 15,
+    "psychology_knowledge/personality_psychology": 15,
+    "psychology_knowledge/social_psychology": 15,
+    "psychology_knowledge/psychological_theories": 15,
+    "social_reasoning/group_dynamics": 21,
+    "social_reasoning/conformity": 7,
+    "social_reasoning/coordination": 19,
+    "social_reasoning/attribution": 7,
+    "social_reasoning/norms": 7,
+    "social_reasoning/conflict_resolution": 7,
+    "social_reasoning/intergroup_relations": 7,
+    "social_reasoning/helping": 7,
+    "social_reasoning/communication": 6,
+    "social_reasoning/participation": 6,
+    "social_reasoning/social_influence": 6,
+    "theory_of_mind/false_belief": 20,
+    "theory_of_mind/epistemic_access": 32,
+    "theory_of_mind/second_order_belief": 14,
+    "theory_of_mind/mental_state_inference": 27,
+    "theory_of_mind/perspective_taking": 7
+  }
+}

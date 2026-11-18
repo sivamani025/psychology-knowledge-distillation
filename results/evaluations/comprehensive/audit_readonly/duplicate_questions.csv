@@ -1,0 +1,64 @@
+﻿normalized_question,item_ids,count
+which conclusion is best supported,BI_013;BI_049;EI_006;EI_039,4
+what does this illustrate,BI_018;EI_079,2
+what is the best conclusion,BI_029;BI_061,2
+which explanation is most plausible,BI_030;TM_006;TM_016;TM_026;TM_036;TM_046;TM_056;TM_066,8
+which statement is most accurate,BI_052;TM_002;TM_012;TM_022;TM_032;TM_042;TM_052;TM_062,8
+what does this suggest,BI_066;EI_025,2
+what is the best interpretation,BI_067;BI_070,2
+what is the most defensible conclusion,BI_069;BI_080,2
+what is the best next step,BI_085;EI_085;EI_094,3
+which conclusion is most appropriate,BI_092;EI_015,2
+which conclusion is most defensible,CD_001;CD_006;CD_011;CD_016;CD_021;CD_026;CD_031;CD_036;CD_041;CD_046;CD_051;CD_056;CD_061;CD_066;CD_071;CD_076;CD_081;CD_086;CD_091;CD_096;EI_063,21
+what should the organizer revise,CD_002;CD_007;CD_012;CD_017;CD_022;CD_027;CD_032;CD_037;CD_042;CD_047;CD_052;CD_057;CD_062;CD_067;CD_072;CD_077;CD_082;CD_087;CD_092;CD_097,20
+what is the strongest interpretation after the explanation,CD_003;CD_008;CD_013;CD_018;CD_023;CD_028;CD_033;CD_038;CD_043;CD_048;CD_053;CD_058;CD_063;CD_068;CD_073;CD_078;CD_083;CD_088;CD_093;CD_098,20
+what should a human aware system infer,CD_004;CD_009;CD_014;CD_019;CD_024;CD_029;CD_034;CD_039;CD_044;CD_049;CD_054;CD_059;CD_064;CD_069;CD_074;CD_079;CD_084;CD_089;CD_094;CD_099,20
+which response best supports sound group reasoning,CD_005;CD_010;CD_015;CD_020;CD_025;CD_030;CD_035;CD_040;CD_045;CD_050;CD_055;CD_060;CD_065;CD_070;CD_075;CD_080;CD_085;CD_090;CD_095;CD_100,20
+what should an observer conclude,EI_014;EI_099,2
+what is the most defensible interpretation,EI_017;EI_040,2
+which interpretation is most accurate,EI_024;EI_100,2
+which interpretation is most appropriate,EI_028;EI_061,2
+which inference is most appropriate,EI_068;EI_089,2
+what is the student s most likely goal,II_001;II_011;II_021;II_031;II_041;II_051;II_061,7
+what is the technician most likely trying to do,II_002;II_012;II_022;II_032;II_042;II_052;II_062,7
+which intention best explains these actions,II_003;II_013;II_023;II_033;II_043;II_053;II_063,7
+what is the researcher trying to obtain,II_004;II_014;II_024;II_034;II_044;II_054;II_064,7
+what is the team s immediate intention,II_005;II_015;II_025;II_035;II_045;II_055;II_065,7
+what goal best explains the request,II_006;II_016;II_026;II_036;II_046;II_056;II_066,7
+what is the student s likely intention,II_007;II_017;II_027;II_037;II_047;II_057;II_067,7
+what is the customer s likely goal,II_008;II_018;II_028;II_038;II_048;II_058;II_068,7
+what is the analyst trying to do,II_009;II_019;II_029;II_039;II_049;II_059;II_069,7
+what is the facilitator most likely intending,II_010;II_020;II_030;II_040;II_050;II_060;II_070,7
+what is the visitor most likely trying to do,II_071;II_076;II_081;II_086;II_091;II_096,6
+what is the crew s likely immediate intention,II_072;II_077;II_082;II_087;II_092;II_097,6
+what is the conservator most likely assessing,II_073;II_078;II_083;II_088;II_093;II_098,6
+what is the coordinator trying to establish,II_074;II_079;II_084;II_089;II_094;II_099,6
+what is the organizer trying to check,II_075;II_080;II_085;II_090;II_095;II_100,6
+which group process problem is most evident,SR_001;SR_011;SR_021;SR_031;SR_041;SR_051;SR_061,7
+what influence may explain the silence,SR_002;SR_012;SR_022;SR_032;SR_042;SR_052;SR_062,7
+what would most directly improve coordination,SR_003;SR_013;SR_023;SR_033;SR_043;SR_053;SR_063,7
+which bias is illustrated,SR_004;SR_014;SR_024;SR_034;SR_044;SR_054;SR_064,7
+what process may have occurred,SR_005;SR_015;SR_025;SR_035;SR_045;SR_055;SR_065,7
+which phenomenon best describes this,SR_006;SR_016;SR_026;SR_036;SR_046;SR_056;SR_066,7
+what social influence is most relevant,SR_007;SR_017;SR_027;SR_037;SR_047;SR_057;SR_067,7
+what is the mediator trying to support,SR_008;SR_018;SR_028;SR_038;SR_048;SR_058;SR_068,7
+which tendency may be involved,SR_009;SR_019;SR_029;SR_039;SR_049;SR_059;SR_069,7
+what mechanism may reduce intervention,SR_010;SR_020;SR_030;SR_040;SR_050;SR_060;SR_070,7
+what coordination risk does this create,SR_071;SR_076;SR_081;SR_086;SR_091;SR_096,6
+what should the facilitator avoid inferring,SR_072;SR_077;SR_082;SR_087;SR_092;SR_097,6
+which social process issue is most evident,SR_073;SR_078;SR_083;SR_088;SR_093;SR_098,6
+what is the main participation concern,SR_074;SR_079;SR_084;SR_089;SR_094;SR_099,6
+which influence may be operating,SR_075;SR_080;SR_085;SR_090;SR_095;SR_100,6
+where does lara believe the parcel is,TM_001;TM_011;TM_021;TM_031;TM_041;TM_051;TM_061,7
+what ability does the child demonstrate,TM_003;TM_013;TM_023;TM_033;TM_043;TM_053;TM_063,7
+what kind of mental state representation is mina making,TM_004;TM_014;TM_024;TM_034;TM_044;TM_054;TM_064,7
+what is the most appropriate inference,TM_005;TM_015;TM_025;TM_035;TM_045;TM_055;TM_065,7
+what should the teacher consider when interpreting the student s response,TM_007;TM_017;TM_027;TM_037;TM_047;TM_057;TM_067,7
+what does this statement reveal,TM_008;TM_018;TM_028;TM_038;TM_048;TM_058;TM_068,7
+what is the child tracking,TM_009;TM_019;TM_029;TM_039;TM_049;TM_059;TM_069,7
+what does this reasoning demonstrate,TM_010;TM_020;TM_030;TM_040;TM_050;TM_060;TM_070,7
+what does the specialist who did not see the move most likely believe,TM_071;TM_076;TM_081;TM_086;TM_091;TM_096,6
+what can the collaborator safely infer about the other team members knowledge,TM_072;TM_077;TM_082;TM_087;TM_092;TM_097,6
+what should a tom system represent,TM_073;TM_078;TM_083;TM_088;TM_093;TM_098,6
+what is the central perspective difference,TM_074;TM_079;TM_084;TM_089;TM_094;TM_099,6
+what should the visitor avoid assuming,TM_075;TM_080;TM_085;TM_090;TM_095;TM_100,6

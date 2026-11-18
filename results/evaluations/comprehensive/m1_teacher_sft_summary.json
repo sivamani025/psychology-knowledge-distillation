@@ -1,0 +1,29 @@
+{
+  "items": 700,
+  "accuracy": 0.9928571428571429,
+  "macro_f1": 0.9929492589143678,
+  "invalid_response_rate": 0.0,
+  "valid_responses": 700,
+  "correct": 695,
+  "dimension_accuracy": {
+    "belief_inference": 0.98,
+    "cross_domain_generalization": 1.0,
+    "emotion_inference": 1.0,
+    "intention_inference": 1.0,
+    "psychology_knowledge": 1.0,
+    "social_reasoning": 1.0,
+    "theory_of_mind": 0.97
+  },
+  "difficulty_accuracy": {
+    "easy": 0.9857142857142858,
+    "hard": 1.0,
+    "medium": 0.9942857142857143
+  },
+  "generalization_accuracy": {
+    "False": 0.9933333333333333,
+    "True": 0.992
+  },
+  "total_runtime_seconds": 510.0215651988983,
+  "peak_gpu_memory_mb": 6037.8779296875,
+  "mean_latency_seconds": 0.6937408031428588
+}

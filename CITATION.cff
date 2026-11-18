@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the associated research paper when published."
+title: "Psychology Knowledge Distillation"
+type: software
+authors:
+  - family-names: "AUTHOR_TO_CONFIRM"
+    given-names: "AUTHOR_TO_CONFIRM"
+version: 0.1.0
+date-released: 2026-11-18

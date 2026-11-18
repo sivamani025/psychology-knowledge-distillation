@@ -1,0 +1,61 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Model weights and checkpoints
+models/
+checkpoints/
+checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.gguf
+
+# Research datasets - exclude entire directory
+/data/
+
+# Generated artifacts
+/artifacts/
+
+# Logs and experiment caches
+logs/
+*.log
+runs/
+wandb/
+mlruns/
+cache/
+tmp/
+temp/
+
+# Large archives
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Environment snapshots
+requirements-lock.txt

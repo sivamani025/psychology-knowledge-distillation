@@ -1,0 +1,19 @@
+{
+  "benchmark": "D:\\MTech_Projects\\Psychology-Knowledge-Distillation\\data\\evaluation_benchmark\\benchmark.jsonl",
+  "items": 700,
+  "models_requested": [
+    "m0_base",
+    "m1_teacher_sft",
+    "m2_student_sft",
+    "m2_student_sft_seed43",
+    "m2_student_sft_seed44",
+    "m3_student_kd",
+    "m3_student_kd_seed43",
+    "m3_student_kd_seed44"
+  ],
+  "max_new_tokens": 8,
+  "do_sample": false,
+  "quantization": "4bit-nf4-fp16-double-quant",
+  "invalid_response_policy": "count_as_incorrect",
+  "prompt_version": "kd_mcq_v1"
+}

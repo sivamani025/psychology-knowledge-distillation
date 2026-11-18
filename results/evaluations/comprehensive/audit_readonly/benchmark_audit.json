@@ -1,0 +1,111 @@
+{
+  "benchmark_file": "data\\evaluation_benchmark\\benchmark.jsonl",
+  "record_count": 700,
+  "jsonl_parse_errors": [],
+  "unique_nonempty_item_ids": 700,
+  "duplicate_item_ids": [],
+  "dimension_counts": {
+    "belief_inference": 100,
+    "cross_domain_generalization": 100,
+    "emotion_inference": 100,
+    "intention_inference": 100,
+    "psychology_knowledge": 100,
+    "social_reasoning": 100,
+    "theory_of_mind": 100
+  },
+  "difficulty_counts": {
+    "easy": 210,
+    "medium": 350,
+    "hard": 140
+  },
+  "answer_key_counts": {
+    "A": 175,
+    "B": 182,
+    "C": 178,
+    "D": 165
+  },
+  "evaluation_type_counts": {
+    "scenario_reasoning": 600,
+    "conceptual_knowledge": 100
+  },
+  "generalization_counts": {
+    "False": 450,
+    "True": 250
+  },
+  "missing_required_field_records": 0,
+  "empty_scenario_records": 100,
+  "invalid_answer_key_item_ids": [],
+  "duplicate_option_item_ids": [],
+  "exact_duplicate_question_groups": 63,
+  "exact_duplicate_scenario_groups": 50,
+  "similarity_threshold": 0.82,
+  "similar_pairs_count": 1918,
+  "suspected_encoding_item_ids": [
+    "BI_011"
+  ],
+  "spec_check": {
+    "expected_total": 700,
+    "actual_total": 700,
+    "total_matches_spec": true,
+    "expected_difficulty": {
+      "easy": 210,
+      "medium": 350,
+      "hard": 140
+    },
+    "actual_difficulty": {
+      "easy": 210,
+      "medium": 350,
+      "hard": 140
+    },
+    "expected_dimensions": [
+      {
+        "dimension": "psychology_knowledge",
+        "familiar_items": 100,
+        "generalization_items": 0,
+        "total": 100
+      },
+      {
+        "dimension": "emotion_inference",
+        "familiar_items": 70,
+        "generalization_items": 30,
+        "total": 100
+      },
+      {
+        "dimension": "belief_inference",
+        "familiar_items": 70,
+        "generalization_items": 30,
+        "total": 100
+      },
+      {
+        "dimension": "intention_inference",
+        "familiar_items": 70,
+        "generalization_items": 30,
+        "total": 100
+      },
+      {
+        "dimension": "theory_of_mind",
+        "familiar_items": 70,
+        "generalization_items": 30,
+        "total": 100
+      },
+      {
+        "dimension": "social_reasoning",
+        "familiar_items": 70,
+        "generalization_items": 30,
+        "total": 100
+      },
+      {
+        "dimension": "cross_domain_generalization",
+        "familiar_items": 0,
+        "generalization_items": 100,
+        "total": 100
+      }
+    ]
+  },
+  "component_comparison_rows": 1500,
+  "notes": [
+    "Similarity flags require human review and do not establish invalid duplication.",
+    "An empty scenario is reported descriptively; whether it is valid depends on evaluation_type and benchmark policy.",
+    "This script does not modify input benchmark files or answer keys."
+  ]
+}

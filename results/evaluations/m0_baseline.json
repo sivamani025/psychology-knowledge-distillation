@@ -1,0 +1,104 @@
+{
+  "experiment": "psychology_kd",
+  "model": "Qwen/Qwen3-1.7B",
+  "model_stage": "M0_base",
+  "question_count": 10,
+  "generation_settings": {
+    "max_new_tokens": 180,
+    "do_sample": false,
+    "enable_thinking": false
+  },
+  "results": [
+    {
+      "id": "P01",
+      "category": "learning",
+      "question": "What is the difference between classical and operant conditioning?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Classical and operant conditioning are two fundamental types of **learning** that are central to behavioral psychology. They differ in the **type of behavior** they involve, the **reinforcement** or **punishment** involved, and the **mechanism** by which learning occurs.\n\n---\n\n### **1. Classical Conditioning (Pavlovian Conditioning)**\n\n**Key Features:**\n\n- **Involves involuntary responses** (e.g., salivation, heart rate).\n- **Learned association** between **an involuntary stimulus** and **an involuntary response**.\n- **Unconditioned stimulus (US)** and **unconditioned response (UR)** are naturally linked.\n- **Conditioned stimulus (CS)** becomes a **neutral stimulus** that elicits a **conditioned response (CR)**.\n\n**Example:**\n- **Unconditioned stimulus (US):** Food\n-",
+      "generated_tokens": 180,
+      "generation_seconds": 4.826
+    },
+    {
+      "id": "P02",
+      "category": "memory",
+      "question": "Explain the difference between working memory and long-term memory.",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Working memory and long-term memory are two key components of human memory, and they serve different functions in the brain. Here's a clear explanation of their differences:\n\n---\n\n### **1. Definition**\n\n- **Working Memory**:\n  - It is the **short-term, temporary storage** of information that is **currently being used**.\n  - It allows you to **hold and manipulate information** in your mind for a short period of time (usually a few seconds to a few minutes).\n  - It is **active and engaged** during tasks like problem-solving, reasoning, or following instructions.\n\n- **Long-Term Memory**:\n  - It is the **permanent, stored information** that can be **retained over a long period of time**.\n  - It is **not actively used** in the moment but is **stored for future use**.\n  - It can be **re",
+      "generated_tokens": 180,
+      "generation_seconds": 4.435
+    },
+    {
+      "id": "P03",
+      "category": "emotion",
+      "question": "How can emotions influence human decision-making?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Emotions play a significant role in human decision-making, often influencing choices in ways that are not always rational or conscious. Here's a structured explanation of how emotions can influence decision-making:\n\n---\n\n### **1. Emotional Influence on Decision-Making**\nEmotions can act as **biases** or **heuristics**, shaping how individuals perceive, interpret, and respond to information. They can:\n\n- **Speed up decision-making**: Emotions often trigger rapid responses, especially in high-stress or urgent situations.\n- **Distort perception**: Emotions can lead to **emotional reasoning**, where people believe their emotions are the best indicator of reality.\n- **Affect risk assessment**: Fear or excitement can make people overestimate or underestimate risks.\n\n---\n\n### **2. Key Emotion-Driven Processes**\n- **Arousal and Alertness**: Fear or excitement can heighten alertness, leading",
+      "generated_tokens": 180,
+      "generation_seconds": 4.442
+    },
+    {
+      "id": "P04",
+      "category": "social_psychology",
+      "question": "What is cognitive dissonance? Give a simple example.",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "**Cognitive dissonance** is a psychological concept that describes the discomfort or tension experienced when a person holds two or more conflicting beliefs, values, or ideas at the same time. It occurs when someone is faced with contradictory information or choices, and they feel uncomfortable because their existing beliefs or behaviors don't align.\n\n### **Simple Example:**\nImagine you decide to eat a healthy salad for lunch, but you know that you're going to a party where your friend is eating a delicious pizza. You feel conflicted because you want to eat healthy, but you also want to enjoy the party.\n\n- **Conflict:** You want to eat healthy, but you're going to a party where you'll eat pizza.\n- **Dissonance:** You feel uncomfortable because you're torn between two conflicting desires.\n- **Resolution:** To reduce the discomfort, you might say, \"I'll eat the salad and",
+      "generated_tokens": 180,
+      "generation_seconds": 4.492
+    },
+    {
+      "id": "P05",
+      "category": "development",
+      "question": "What is the difference between reinforcement and punishment?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Reinforcement and punishment are both concepts in behavioral psychology, but they differ in their purpose and effect on behavior.\n\n### **Reinforcement**\n- **Definition**: Reinforcement is a process that increases the likelihood of a behavior being repeated. It is a **positive** stimulus that strengthens a behavior.\n- **Types**:\n  - **Positive Reinforcement**: A **positive stimulus** (something pleasant) is added after a behavior, making it more likely to occur again.\n    - Example: A child receives praise (positive reinforcement) for completing their homework.\n  - **Negative Reinforcement**: A **negative stimulus** (something unpleasant) is removed after a behavior, making it more likely to occur again.\n    - Example: A person takes a pill (negative stimulus) to relieve a headache, so they take the pill to avoid the pain.\n\n- **Effect**: Reinforcement makes behavior more likely",
+      "generated_tokens": 180,
+      "generation_seconds": 4.425
+    },
+    {
+      "id": "P06",
+      "category": "research_methods",
+      "question": "Why is a control group useful in a psychological experiment?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "A control group is a crucial component in a psychological experiment because it helps ensure the validity and reliability of the results. Here's why it's useful:\n\n### 1. **Provides a Benchmark for Comparison**\n- The control group serves as a baseline, allowing researchers to compare the effects of the experimental treatment against a group that does not receive it.\n- This helps determine whether any observed changes in the experimental group are due to the treatment or other factors.\n\n### 2. **Helps Identify Confounding Variables**\n- By having a control group, researchers can isolate the effect of the independent variable (the treatment) while controlling for other potential influences.\n- This reduces the risk of confounding variables (factors that could affect the outcome but are not the focus of the study).\n\n### 3. **Ensures Validity of Results**\n- A well-designed experiment with a control group increases the internal validity",
+      "generated_tokens": 180,
+      "generation_seconds": 4.455
+    },
+    {
+      "id": "P07",
+      "category": "cognition",
+      "question": "How do attention and perception differ?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Attention and perception are two related but distinct psychological processes that play a crucial role in how we experience the world. Here's a clear distinction between them:\n\n---\n\n### **1. Perception**\n**Definition**:  \nPerception is the process of interpreting and organizing sensory information to make sense of the environment. It involves recognizing and interpreting stimuli based on prior knowledge, expectations, and context.\n\n**Key Points**:\n- **Sensory Input**: Perception begins with sensory input (e.g., sight, sound, touch).\n- **Interpretation**: It involves interpreting raw sensory data into meaningful experiences.\n- **Contextual**: Perception is influenced by context, culture, and personal experience.\n- **Example**: Seeing a red apple and recognizing it as an apple, not a car or a blood cell.\n\n---\n\n### **2. Attention**\n**Definition**:  \nAttention is the process of selectively concentrating on certain stimuli while",
+      "generated_tokens": 180,
+      "generation_seconds": 4.452
+    },
+    {
+      "id": "P08",
+      "category": "personality",
+      "question": "What is the difference between a personality trait and a temporary emotional state?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "A **personality trait** and a **temporary emotional state** are two distinct psychological concepts, and they differ in **duration, stability, and function**. Here's a breakdown of the key differences:\n\n---\n\n### **1. Definition**\n\n- **Personality Trait**:\n  - A **long-term, stable characteristic** of a person that influences their behavior, thoughts, and emotions.\n  - Examples: **Agreeableness**, **Conscientiousness**, **Neuroticism**, **Openness to Experience**.\n  - These traits are **influenced by genetics and environment** and are **consistent over time**.\n\n- **Temporary Emotional State**:\n  - A **short-term, situational** reaction to a specific event or situation.\n  - Examples: **Anger**, **Sadness**, **Excitement**, **Anxiety**.\n  - These states",
+      "generated_tokens": 180,
+      "generation_seconds": 4.523
+    },
+    {
+      "id": "P09",
+      "category": "motivation",
+      "question": "What is the difference between intrinsic and extrinsic motivation?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Intrinsic and extrinsic motivation are two distinct types of motivation that drive human behavior. They differ in the **source of the motivation** and the **type of reward or satisfaction** they provide.\n\n---\n\n### **Intrinsic Motivation**\n\n**Definition:**  \nIntrinsic motivation is the **internal drive** that comes from **within the individual**. It is driven by **interest, enjoyment, curiosity, or personal satisfaction**.\n\n**Key Characteristics:**\n- **Internal:** The person feels a **natural desire** to engage in an activity.\n- **Self-determined:** The person **chooses** to do something, not because of an external reward.\n- **Long-term:** It tends to be **sustained** and **lasting**.\n- **Examples:**  \n  - Learning a new language for fun.  \n  - Reading a book because you enjoy the stories.  \n  - Painting",
+      "generated_tokens": 180,
+      "generation_seconds": 4.505
+    },
+    {
+      "id": "P10",
+      "category": "critical_thinking",
+      "question": "Why does correlation alone not establish causation?",
+      "model_id": "Qwen/Qwen3-1.7B",
+      "answer": "Correlation alone does not establish causation because **correlation indicates that two variables are related, but it does not prove that one causes the other**. Here's a breakdown of why this is the case:\n\n---\n\n### 1. **Correlation Does Not Imply Causation**\n- **Correlation** is a statistical measure that shows a relationship between two variables. It can indicate that one variable may be related to another, but it does not show that one causes the other.\n- For example, if ice cream sales and drowning incidents are correlated, it doesn't mean that eating ice cream causes drowning. Instead, both are influenced by a third factor: summer heat.\n\n---\n\n### 2. **There Can Be a Third Variable (Confounding Variable)**\n- A **confounding variable** is a third factor that influences both variables. It can create a false appearance of a causal relationship",
+      "generated_tokens": 180,
+      "generation_seconds": 4.584
+    }
+  ],
+  "evaluation_note": "Baseline generations only. This script does not calculate psychological correctness or quality scores."
+}

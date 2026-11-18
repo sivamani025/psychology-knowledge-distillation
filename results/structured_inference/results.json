@@ -1,0 +1,74 @@
+[
+    {
+        "model": "m0_base",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m1_teacher_sft",
+        "response": "A",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m2_student_sft",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m2_student_sft_seed43",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m2_student_sft_seed44",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m3_student_kd",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m3_student_kd_seed43",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    },
+    {
+        "model": "m3_student_kd_seed44",
+        "response": "A. Drawer",
+        "answer": "A",
+        "valid_format": true,
+        "expected_answer": "A",
+        "correct": true,
+        "error": null
+    }
+]
